@@ -11,6 +11,13 @@ export const metadata: Metadata = {
 
 const posts: BlogPost[] = [
   {
+    date: '1 Dicembre 2026',
+    tag: 'AI',
+    title: 'AI nelle imprese della Campania: cosa dicono i dati (e da dove partire)',
+    excerpt: 'In Campania usa l\'intelligenza artificiale circa un\'impresa su dieci, ma il numero che conta è un altro: senza strumenti digitali di base la probabilità di usarla è del 4,8%, con tutti e cinque sale al 75,5%. Quattro fonti lette con calma e il primo passo concreto, quello noioso.',
+    slug: 'ai-imprese-campania-dati-da-dove-partire',
+  },
+  {
     date: '30 Novembre 2026',
     tag: 'Personali',
     title: 'Se ti senti indietro rispetto agli altri, leggi questo',

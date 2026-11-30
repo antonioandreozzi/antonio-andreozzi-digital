@@ -138,5 +138,15 @@
     "pillar": "Personali (storia personale: mappa contenuti famiglia 3 'Se ti senti X', titolo 5, formula 4; rif. Ascani ep. 12; seme storie-personali id 3; richiesto da Antonio in chat, solo articolo)",
     "emozione": "Riconoscimento",
     "hook_pattern": "G. Scena cinematografica"
+  },
+  {
+    "date": "2026-12-01",
+    "slug": "ai-imprese-campania-dati-da-dove-partire",
+    "source": "market",
+    "pool_file": null,
+    "topic_id": null,
+    "pillar": "AI (richiesto da Antonio in chat: report competitor/content strategy, titoli 7-8 della settimana; dati I-Com/Istat, Ipsos-Meta, Banca d'Italia, Unioncamere)",
+    "emozione": "Sicurezza",
+    "hook_pattern": "A. Verità scomoda italiana"
   }
 ]
