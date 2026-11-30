@@ -16,7 +16,7 @@ export default function ArticoloBlog() {
             <div className="flex items-center gap-3 mb-6">
               <span style={{ display: 'block', width: '24px', height: '1px', background: 'var(--accent)' }} />
               <span style={{ fontSize: '0.65rem', letterSpacing: '0.18em', textTransform: 'uppercase', color: 'var(--accent)', fontWeight: 500, fontFamily: 'var(--font-inter)' }}>
-                Brand
+                Personali
               </span>
             </div>
             <h1 className="font-display" style={{ fontSize: 'clamp(2rem, 5vw, 3.8rem)', fontWeight: 300, lineHeight: 1.1, color: 'var(--text-primary)', marginBottom: '1.5rem' }}>

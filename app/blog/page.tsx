@@ -1,6 +1,7 @@
 ﻿import type { Metadata } from 'next'
 import Footer from '@/components/layout/Footer'
 import PageHeader from '@/components/shared/PageHeader'
+import BlogGrid, { type BlogPost } from '@/components/shared/BlogGrid'
 
 export const metadata: Metadata = {
   title: 'Blog',
@@ -8,12 +9,12 @@ export const metadata: Metadata = {
     'Articoli su brand, marketing, intelligenza artificiale e comunicazione. Niente tattiche del mese — solo riflessioni utili per chi costruisce qualcosa di duraturo.',
 }
 
-const posts: { date: string; tag: string; title: string; excerpt: string; slug: string }[] = [
+const posts: BlogPost[] = [
   {
     date: '30 Novembre 2026',
-    tag: 'Brand',
+    tag: 'Personali',
     title: 'Se ti senti indietro rispetto agli altri, leggi questo',
-    excerpt: 'C\'è stato un periodo in cui ogni traguardo degli altri diventava il metro per misurare il mio. Cosa ho capito sul confronto, cosa mi hanno insegnato Seneca e Frankl, e le tre abitudini che mi hanno rimesso in cammino.',
+    excerpt: 'C\'è stato un periodo in cui ogni traguardo degli altri diventava il metro per misurare il mio. Cosa ho capito sul confronto, cosa mi hanno insegnato Seneca e Frankl, e il modo di leggere che mi ha cambiato: diventare il personaggio, e portarlo con me per settimane.',
     slug: 'sentirsi-indietro-rispetto-agli-altri',
   },
   {
@@ -32,14 +33,14 @@ const posts: { date: string; tag: string; title: string; excerpt: string; slug: 
   },
   {
     date: '23 Novembre 2026',
-    tag: 'Brand',
+    tag: 'Personali',
     title: 'Le frasi che sentivo da bambino e che decidono ancora come lavoro',
     excerpt: '«I soldi non crescono sugli alberi» e «Trovati un posto fisso»: due frasi di casa che hanno accompagnato le mie scelte di lavoro. Come riconoscere i copioni dell\'infanzia e decidere quali tenere.',
     slug: 'frasi-infanzia-soldi-lavoro-imprenditore',
   },
   {
     date: '23 Novembre 2026',
-    tag: 'Brand',
+    tag: 'Personali',
     title: 'Il periodo in cui non sapevo più cosa stavo facendo',
     excerpt: 'Dopo il mio primo progetto fallito, per qualche mese la mattina restavo a letto a rimandare. Cosa mi ha fatto ripartire, e perché oggi penso che fermarsi faccia parte del lavoro.',
     slug: 'sentirsi-perso-nel-lavoro-imprenditore',
@@ -227,81 +228,7 @@ export default function Blog() {
 
         <section className="section-padding" style={{ background: 'var(--bg-surface)' }}>
           <div className="container-site">
-            {/* Filter bar */}
-            <div
-              className="flex flex-wrap gap-3 mb-14"
-              style={{ borderBottom: '1px solid var(--border)', paddingBottom: '1.5rem' }}
-            >
-              {['Tutti', 'Brand', 'AI', 'Comunicazione', 'Posizionamento', 'Content Strategy'].map((tag) => (
-                <button
-                  key={tag}
-                  style={{
-                    fontSize: '0.6rem',
-                    letterSpacing: '0.12em',
-                    textTransform: 'uppercase',
-                    color: tag === 'Tutti' ? 'var(--bg-void)' : 'var(--text-muted)',
-                    background: tag === 'Tutti' ? 'var(--accent)' : 'transparent',
-                    border: '1px solid var(--border)',
-                    padding: '0.35rem 0.8rem',
-                    fontFamily: 'var(--font-inter)',
-                    cursor: 'pointer',
-                    transition: 'all 0.2s ease',
-                  }}
-                >
-                  {tag}
-                </button>
-              ))}
-            </div>
-
-            {/* Posts grid */}
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-px" style={{ border: '1px solid var(--border)', background: 'var(--border)' }}>
-              {posts.map((post) => (
-                <article
-                  key={post.title}
-                  className="card-hover"
-                  style={{
-                    padding: 'clamp(1.5rem, 3vw, 2.5rem)',
-                    display: 'flex',
-                    flexDirection: 'column',
-                    gap: '1rem',
-                  }}
-                >
-                  <div className="flex items-center justify-between">
-                    <span style={{ fontSize: '0.6rem', letterSpacing: '0.14em', textTransform: 'uppercase', color: 'var(--accent)', fontFamily: 'var(--font-inter)' }}>
-                      {post.tag}
-                    </span>
-                    <span style={{ fontSize: '0.65rem', color: 'var(--text-muted)', fontFamily: 'var(--font-inter)' }}>
-                      {post.date}
-                    </span>
-                  </div>
-                  <h2
-                    className="font-display animated-line"
-                    style={{ fontSize: 'clamp(1.1rem, 1.8vw, 1.4rem)', fontWeight: 400, lineHeight: 1.3, color: 'var(--text-primary)' }}
-                  >
-                    <a href={post.slug} style={{ textDecoration: 'none', color: 'inherit' }}>
-                      {post.title}
-                    </a>
-                  </h2>
-                  <p style={{ fontSize: '0.85rem', lineHeight: 1.75, color: 'var(--text-muted)', fontFamily: 'var(--font-inter)', fontWeight: 300, flexGrow: 1 }}>
-                    {post.excerpt}
-                  </p>
-                  <a
-                    href={post.slug}
-                    style={{
-                      fontSize: '0.65rem',
-                      letterSpacing: '0.14em',
-                      textTransform: 'uppercase',
-                      color: 'var(--accent)',
-                      fontFamily: 'var(--font-inter)',
-                      fontWeight: 500,
-                      textDecoration: 'none',
-                    }}
-                  >
-                    Leggi →
-                  </a>
-                </article>
-              ))}
-            </div>
+            <BlogGrid posts={posts} />
           </div>
         </section>
       </main>
