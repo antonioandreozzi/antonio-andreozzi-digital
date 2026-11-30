@@ -118,5 +118,15 @@
     "pillar": "App & Digital (prima voce della categoria sul blog)",
     "emozione": "Sicurezza",
     "hook_pattern": "B. Open loop strategico"
+  },
+  {
+    "date": "2026-11-30",
+    "slug": "sistema-marketing-pmi-caserta-napoli",
+    "source": "market",
+    "pool_file": "topics",
+    "topic_id": 18,
+    "pillar": "Posizionamento (stagionalità fine anno/chiusura per le feste + dato Istat AI nelle PMI; angolo affine: topics #18)",
+    "emozione": "Calma",
+    "hook_pattern": "E. Dati e numeri concreti"
   }
 ]

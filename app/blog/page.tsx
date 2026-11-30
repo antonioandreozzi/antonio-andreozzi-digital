@@ -10,6 +10,13 @@ export const metadata: Metadata = {
 
 const posts: { date: string; tag: string; title: string; excerpt: string; slug: string }[] = [
   {
+    date: '30 Novembre 2026',
+    tag: 'Posizionamento',
+    title: 'Sistema di marketing per PMI: come costruirne uno che lavora anche quando chiudi per le feste',
+    excerpt: 'Avere strumenti nuovi, AI compresa, non significa avere un sistema: spesso vuol dire solo più cose da tenere accese a mano. I quattro pezzi che lavorano senza di te, cosa non va mai automatizzato e un piano di cinque giorni da fare prima del 2027.',
+    slug: 'sistema-marketing-pmi-caserta-napoli',
+  },
+  {
     date: '27 Novembre 2026',
     tag: 'App & Digital',
     title: 'Sito web o app: cosa serve davvero alla tua impresa (e la domanda da farti prima di spendere un euro)',
