@@ -128,5 +128,15 @@
     "pillar": "Posizionamento (stagionalità fine anno/chiusura per le feste + dato Istat AI nelle PMI; angolo affine: topics #18)",
     "emozione": "Calma",
     "hook_pattern": "E. Dati e numeri concreti"
+  },
+  {
+    "date": "2026-11-30",
+    "slug": "sentirsi-indietro-rispetto-agli-altri",
+    "source": "market",
+    "pool_file": null,
+    "topic_id": null,
+    "pillar": "Brand (storia personale: mappa contenuti famiglia 3 'Se ti senti X', titolo 5, formula 4; rif. Ascani ep. 12; seme storie-personali id 3; richiesto da Antonio in chat, solo articolo)",
+    "emozione": "Riconoscimento",
+    "hook_pattern": "G. Scena cinematografica"
   }
 ]

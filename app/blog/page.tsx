@@ -11,6 +11,13 @@ export const metadata: Metadata = {
 const posts: { date: string; tag: string; title: string; excerpt: string; slug: string }[] = [
   {
     date: '30 Novembre 2026',
+    tag: 'Brand',
+    title: 'Se ti senti indietro rispetto agli altri, leggi questo',
+    excerpt: 'C\'è stato un periodo in cui ogni traguardo degli altri diventava il metro per misurare il mio. Cosa ho capito sul confronto, cosa mi hanno insegnato Seneca e Frankl, e le tre abitudini che mi hanno rimesso in cammino.',
+    slug: 'sentirsi-indietro-rispetto-agli-altri',
+  },
+  {
+    date: '30 Novembre 2026',
     tag: 'Posizionamento',
     title: 'Sistema di marketing per PMI: come costruirne uno che lavora anche quando chiudi per le feste',
     excerpt: 'Avere strumenti nuovi, AI compresa, non significa avere un sistema: spesso vuol dire solo più cose da tenere accese a mano. I quattro pezzi che lavorano senza di te, cosa non va mai automatizzato e un piano di cinque giorni da fare prima del 2027.',
