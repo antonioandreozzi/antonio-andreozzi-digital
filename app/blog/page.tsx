@@ -11,6 +11,13 @@ export const metadata: Metadata = {
 
 const posts: BlogPost[] = [
   {
+    date: '4 Dicembre 2026',
+    tag: 'Posizionamento',
+    title: 'Da freelancer a brand: il salto mentale che cambia tutto',
+    excerpt: 'Il freelancer risponde alla domanda “cosa sai fare?”, il brand a un\'altra: “come vedi il problema che ho?”. I tre spostamenti per smettere di vendere ore, il passaparola di Napoli e Caserta visto da vicino e un lavoro di una mattina per preparare il listino del 2027.',
+    slug: 'da-freelancer-a-brand-napoli-caserta',
+  },
+  {
     date: '1 Dicembre 2026',
     tag: 'AI',
     title: 'AI nelle imprese della Campania: cosa dicono i dati (e da dove partire)',

@@ -148,5 +148,15 @@
     "pillar": "AI (richiesto da Antonio in chat: report competitor/content strategy, titoli 7-8 della settimana; dati I-Com/Istat, Ipsos-Meta, Banca d'Italia, Unioncamere)",
     "emozione": "Sicurezza",
     "hook_pattern": "A. Verità scomoda italiana"
+  },
+  {
+    "date": "2026-12-04",
+    "slug": "da-freelancer-a-brand-napoli-caserta",
+    "source": "pool",
+    "pool_file": "topics",
+    "topic_id": 20,
+    "pillar": "Posizionamento (angolo stagionale: listino/tariffe 2027 a dicembre; angolo affine: articoli-1000 #313 e #331; dati MEF partite IVA 2025, CGIA rischio povertà autonomi)",
+    "emozione": "Orgoglio",
+    "hook_pattern": "H. Provocazione manifesto"
   }
 ]
