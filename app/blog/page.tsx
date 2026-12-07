@@ -11,6 +11,13 @@ export const metadata: Metadata = {
 
 const posts: BlogPost[] = [
   {
+    date: '7 Dicembre 2026',
+    tag: 'Brand',
+    title: 'Marketing natalizio per piccole imprese: a Natale non vince chi urla di più, vince chi ha un rituale',
+    excerpt: 'Questo Natale il cliente ha meno margine e sceglie con più attenzione: taglia dove tutto è uguale e spende dove sente un legame. Perché un rituale di brand che si ripete ogni anno vale più di dieci offerte urlate.',
+    slug: 'marketing-natalizio-piccole-imprese-caserta-napoli',
+  },
+  {
     date: '4 Dicembre 2026',
     tag: 'Posizionamento',
     title: 'Da freelancer a brand: il salto mentale che cambia tutto',

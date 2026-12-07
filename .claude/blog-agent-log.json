@@ -158,5 +158,15 @@
     "pillar": "Posizionamento (angolo stagionale: listino/tariffe 2027 a dicembre; angolo affine: articoli-1000 #313 e #331; dati MEF partite IVA 2025, CGIA rischio povertà autonomi)",
     "emozione": "Orgoglio",
     "hook_pattern": "H. Provocazione manifesto"
+  },
+  {
+    "date": "2026-12-07",
+    "slug": "marketing-natalizio-piccole-imprese-caserta-napoli",
+    "source": "market",
+    "pool_file": "articoli-1000",
+    "topic_id": 81,
+    "pillar": "Brand (stagionalità Natale 2026; dati AstraRicerche per Magazzini Gabrielli via Teleborsa 3/12/2026; angolo affine articoli-1000 #81 rituali di brand, pillar Emozioni)",
+    "emozione": "Calma",
+    "hook_pattern": "F. Citazione + contrasto"
   }
 ]
