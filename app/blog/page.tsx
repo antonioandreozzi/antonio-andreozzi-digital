@@ -11,6 +11,13 @@ export const metadata: Metadata = {
 
 const posts: BlogPost[] = [
   {
+    date: '11 Dicembre 2026',
+    tag: 'Content Strategy',
+    title: 'Come costruire un pubblico fedele partendo da zero (quando i follower non bastano più)',
+    excerpt: 'Un post organico raggiunge ormai una piccola parte di chi ti segue: il follower è una possibilità, il pubblico fedele è una relazione. Un sistema in quattro mosse per passare dall\'uno all\'altro, partendo da quello che a Caserta e Napoli si sa già fare al bancone.',
+    slug: 'costruire-pubblico-fedele-caserta-napoli',
+  },
+  {
     date: '7 Dicembre 2026',
     tag: 'Brand',
     title: 'Marketing natalizio per piccole imprese: a Natale non vince chi urla di più, vince chi ha un rituale',
