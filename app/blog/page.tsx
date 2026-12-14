@@ -11,6 +11,13 @@ export const metadata: Metadata = {
 
 const posts: BlogPost[] = [
   {
+    date: '14 Dicembre 2026',
+    tag: 'Posizionamento',
+    title: 'Budget marketing 2027: dove mettere i soldi se sei una PMI (e la riga che quasi nessuno scrive)',
+    excerpt: 'Una PMI raramente sbaglia il budget di marketing perché spende troppo o troppo poco: lo sbaglia perché lo distribuisce su cose che non si parlano. Un metodo in quattro voci per il 2027, cosa togliere e la riga che decide se tutto il resto funzionerà.',
+    slug: 'budget-marketing-2027-pmi-caserta-napoli',
+  },
+  {
     date: '11 Dicembre 2026',
     tag: 'Content Strategy',
     title: 'Come costruire un pubblico fedele partendo da zero (quando i follower non bastano più)',
