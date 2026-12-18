@@ -11,6 +11,13 @@ export const metadata: Metadata = {
 
 const posts: BlogPost[] = [
   {
+    date: '18 Dicembre 2026',
+    tag: 'Brand',
+    title: 'Servizio clienti e AI nelle piccole imprese: il tuo vantaggio è che risponde una persona',
+    excerpt: 'Nel 2026 l\'uso dell\'AI nelle imprese italiane è quasi raddoppiato, e intanto le grandi aziende pubblicizzano il fatto che al telefono risponde un essere umano. Dove l\'intelligenza artificiale aiuta il servizio clienti di una piccola impresa, dove deve restare una persona e come trasformarlo in una promessa di brand.',
+    slug: 'servizio-clienti-ai-piccole-imprese-caserta-napoli',
+  },
+  {
     date: '14 Dicembre 2026',
     tag: 'Posizionamento',
     title: 'Budget marketing 2027: dove mettere i soldi se sei una PMI (e la riga che quasi nessuno scrive)',
