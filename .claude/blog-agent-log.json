@@ -198,5 +198,15 @@
     "pillar": "Brand (dati Istat Imprese e ICT 2026 del 15/12/2026; Sutherland, Spectator 02/12/2026; piano blog content strategy 14/12; angolo affine articoli-1000 #810 brand relazionale, pillar Relazioni & Scopi della Vita)",
     "emozione": "Orgoglio",
     "hook_pattern": "F. Citazione + contrasto"
+  },
+  {
+    "date": "2026-12-21",
+    "slug": "aprire-ecommerce-caserta-napoli",
+    "source": "pool",
+    "pool_file": "topics",
+    "topic_id": 26,
+    "pillar": "E-commerce (apertura di attualità: stop annunci Google Shopping in Italia dal 16/12/2026, Engage e QuiFinanza; dati Istat Imprese e ICT 2026; art. 54-bis Codice del consumo)",
+    "emozione": "Sicurezza",
+    "hook_pattern": "D. Architettura e sistema"
   }
 ]

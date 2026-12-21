@@ -11,6 +11,13 @@ export const metadata: Metadata = {
 
 const posts: BlogPost[] = [
   {
+    date: '21 Dicembre 2026',
+    tag: 'E-commerce',
+    title: 'Come aprire un e-commerce a Caserta e Napoli che vende davvero (e non si limita a esistere)',
+    excerpt: 'Dal 16 dicembre Google ha spento gli annunci Shopping in Italia, e chi viveva solo di quelli ha perso la strada. Le decisioni da prendere prima di aprire uno shop online: a chi vendi, quanto ti resta su un ordine, quali canali sono davvero tuoi.',
+    slug: 'aprire-ecommerce-caserta-napoli',
+  },
+  {
     date: '18 Dicembre 2026',
     tag: 'Brand',
     title: 'Servizio clienti e AI nelle piccole imprese: il tuo vantaggio è che risponde una persona',
