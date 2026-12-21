@@ -1,170 +1,176 @@
-# Content Strategy Report — 2026-12-14
+# Content Strategy Report — 2026-12-21
 
-> Generato dal Content Strategy Agent (run automatico). Fonti interne lette: `reports/competitor-research-report.md` (del 07/12: la versione di questa settimana non c'è ancora), `.claude/topics.json`, `app/blog/page.tsx`, `reports/creator-articles-report.md`, `reports/mappa-contenuti-big.md`, `reports/bozze/README.md`, `reports/bozze/storia-in-attesa.md`, `.claude/storie-personali.json`, `reports/archive/content-strategy-2026-12-07.md`.
+> Generato dal Content Strategy Agent (run automatico). Fonti interne lette: `reports/competitor-research-report.md` (del 14/12: quello di questa settimana non c'è ancora), `.claude/topics.json`, `.claude/blog-agent-log.json`, `app/blog/page.tsx`, `reports/creator-articles-report.md`, `reports/mappa-contenuti-big.md`, `reports/bozze/README.md`, `reports/bozze/storia-in-attesa.md`, `.claude/storie-personali.json`, `reports/archive/content-strategy-2026-12-14.md`.
 >
 > **Metodo e limiti di questo run:**
-> - Finestra controllata: **07/12 – 14/12/2026**. **[A]** = pagina aperta in questo run (per vidIQ, Rephonic e Apple Podcasts è aperto l'*elenco*, non il singolo video o episodio); **[S]** = visto solo il titolo nei risultati di ricerca.
-> - Molte pagine arrivano come **copie salvate** con una data: vidIQ di Hormozi e Martell al **09/12**, di Abdaal e Diary of a CEO all'**08/12**; Apple Podcasts di Mel Robbins al **13/12**; elenco Rephonic di Mazzucchelli al **07/12**. Quello che è uscito dopo quelle date **non è visibile**: per molti creator la seconda metà della settimana resta non verificata.
-> - **Non aperte** (permesso non concesso nel run automatico): pagine vidIQ dirette di Bottoni e Vignali, elenco saggi di Justin Welsh, Rephonic di Gaito e Ascani, feed Spreaker di Mazzucchelli. **Senza dati utili:** Podnews di Mazzucchelli (episodi non caricati), ricerca su Bottoni, Vignali e Ascani (nessun risultato pertinente), Chris Do (nessun contenuto datato trovato).
-> - Instagram, TikTok e LinkedIn non tentati. Nessun dato di traffico, ranking, volumi di ricerca o insight social di Antonio.
+> - Finestra controllata: **14/12 – 21/12/2026**. **[A]** = pagina aperta in questo run (per podcast, feed e vidIQ è aperto l'*elenco*, non il singolo episodio); **[S]** = visto solo il titolo nei risultati di ricerca. I contenuti appena prima della finestra sono segnati.
+> - Molte pagine arrivano come copie salvate. **Ferme a prima della finestra:** vidIQ di Hormozi e Martell (09/12) e di Abdaal (08/12), feed di Mazzucchelli (04/12). Per loro la settimana è "non verificata", non "vuota".
+> - **Non aperte:** vidIQ di Bottoni, Vignali e Ascani, archivi Substack di Bottoni, Vignali e 20/80, newsletter e podcast di Diegoli, podcast di Mark Manson, classifica regionale del Sole 24 Ore. Instagram, TikTok, LinkedIn e pagine YouTube non tentati.
+> - Nessun dato di traffico, ranking, volumi di ricerca o insight social di Antonio.
 
 ---
 
 ## Analisi della settimana
 
 ### In sintesi
-1. **Il blog ha pubblicato due pezzi dal 07/12:** `marketing-natalizio-piccole-imprese-caserta-napoli` (07/12) e `costruire-pubblico-fedele-caserta-napoli` (11/12). Il "Piano blog" del report scorso (pubblico fedele, topic 24) è fatto.
-2. **Le storie personali sono ferme da tre settimane.** In `.claude/storie-personali.json` nessun seme nuovo dal 23/11. Due semi risultano `"used": false` (id 3 e 4), ma il seme 3 è già l'articolo del 30/11: **di fatto resta solo il seme 4 (breve, tipo `umano`) e nessuna storia di tipo `lavoro`**. La bozza in `storia-in-attesa.md` (reel dei semi 3 e 4) aspetta l'ok di Antonio dal 23/11, quindi la routine del martedì e del venerdì non può scriverne altre.
-3. **L'articolo "[N] lezioni del mio 2026" è a rischio.** Chiesto il 30/11 e il 07/12, nessuna risposta in archivio. Per uscire prima di Natale serve la storia **entro il 16/12** (vedi Opportunità urgenti).
-4. **Tesi di Sutherland ora verificata.** "Just bring back human beings" (Spectator Australia, 02/12) è stato letto in questo run: l'automazione ha spostato il lavoro sul cliente (moduli, self-service), e le aziende dovrebbero smettere di copiare Amazon e rimettere persone a rispondere; cita Octopus Energy, che pubblicizza il fatto di rispondere con una persona. È l'appoggio che mancava per il pezzo "AI sì, ma la persona che risponde è il tuo vantaggio" (Piano blog).
-5. **Il tema forte dei big della settimana è "scegliere e rinunciare"**: Hormozi "You cannot have it all. You have to make trades." e "Do only one thing + do it for a very long time…"; Montemagno "Essere odiato da un branco di idioti è il prezzo da pagare per non essere uno di loro". Si presta ai bilanci di fine anno e ai contenuti umani della settimana.
+1. **I dati Istat 2026 sono usciti (15/12) e il nostro articolo sulla Campania è superato.** L'uso dell'AI nelle imprese con almeno 10 addetti passa dal 16,4% al **29,5%**; Sud e Isole **23,3%** ([Statreport Istat](https://www.istat.it/wp-content/uploads/2026/12/Statreport_ICT2026.pdf) [A]). `ai-imprese-campania-dati-da-dove-partire` dice ancora "circa un'impresa su dieci". **Days to Connect ha già aggiornato la sua pagina il 20/12**, con un dato per la Campania: **22,5%** ([pagina](https://www.daystoconnect.com/approfondimenti/intelligenza-artificiale-napoli-campania) [A]). È il lavoro più urgente sul blog.
+2. **Dal 16/12 gli annunci Shopping di Google non si vedono più in Italia**, in piena stagione dei regali ([Boraso](https://www.boraso.com/blog/stop-google-shopping-italia/) [A]; [QuiFinanza, 04/12](https://quifinanza.it/innovazione/google-shopping-annunci-italia-sospensione/1026937/) [A]). È una notizia concreta per chi vende online e apre bene l'articolo sull'e-commerce, ancora da scrivere (topic 26).
+3. **Il blog tiene il ritmo:** `budget-marketing-2027-pmi-caserta-napoli` (14/12) e `servizio-clienti-ai-piccole-imprese-caserta-napoli` (18/12). Il secondo è il "Piano blog" della settimana scorsa: fatto.
+4. **I contenuti personali sono fermi da quattro settimane.** Nessun seme nuovo dal 23/11 e la bozza in attesa ha 28 giorni. L'articolo "Le lezioni del mio 2026" è stato chiesto il 30/11, il 07/12 e il 14/12 senza una storia. Questa settimana cambio richiesta: **una domanda sola, una risposta a voce** (contenuto umano A).
+5. **Tema forte dei big: chiudere l'anno senza i soliti propositi.** Bloom propone obiettivi, sistemi e "anti-obiettivi" (16/12); Joe Hudson da Bartlett dice che i propositi falliscono perché nascono dal "dovrei" (17/12); Skande invita a lasciare le scelte difese solo per inerzia (15/12); Godin a scegliere obiettivi della misura giusta (13/12).
 
 ### Cosa ha funzionato nei competitor
-**Performance dei competitor locali non verificabile:** il report competitor di questa settimana non c'è ancora; quello del 07/12 non riporta views o condivisioni dei consulenti campani. Valgono le sue indicazioni ancora aperte:
-- **Days to Connect (Caserta)** presidia "intelligenza artificiale Napoli / Campania" con i dati Istat (guida aggiornata al 05/12). Il nostro `ai-imprese-campania-dati-da-dove-partire` (01/12) va aggiornato con il dato Istat del 33,4% di imprese che usano l'AI senza indicare una finalità (Istat *Imprese e ICT 2025*, ripreso da Data Manager, 01/12) e con la nota "Istat non pubblica il dato solo per la Campania".
-- Il report competitor segnalava che l'edizione 2025 di *Imprese e ICT* uscì il 15/12: i dati nuovi **potrebbero** arrivare questa settimana (data non confermata, da controllare su istat.it prima di scriverne).
-
-**Cosa ha funzionato tra i big (numeri dalle copie vidIQ, non aggiornati a oggi):**
-- Hormozi: il long-form "Every Business Lesson That Made Me a Centi-Millionaire" (06/12) è a **187.705** views al 09/12; tra gli short il più visto della settimana è "I will not get into a business with less than 80% gross margins." (08/12, **51.988**).
-- Martell: "Ranking the best use cases for AI in business" (07/12) a **10.350** views nelle prime 26 ore circa (copia del 09/12).
-- Diary of a CEO: l'episodio con Cembalest sull'AI (03/12) è salito a **4,67 milioni** (copia dell'08/12; era 3,66 milioni al 06/12).
-- Montemagno: Rephonic segna come "Popular" "Ho Lanciato Una Startup in 7 Giorni" (08/12) e "Vuoi Aprire Un Business Dopo L'Università? Guarda Questo Video" (06/12). Nessuna cifra di ascolti.
+- **Performance dei competitor locali non verificabile:** nessuna fonte riporta views o condivisioni.
+- **Days to Connect (Caserta)** è il concorrente più rapido sulla ricerca "AI Campania": dati 2026 entro cinque giorni, ripartizioni complete (Nord-ovest 33,6%, Nord-est 31,5%, Centro 28,0%, Sud e Isole 23,3%), ostacoli, fondi, FAQ. Non risulta un piano operativo per una piccola impresa: dalla struttura della pagina, è lì che il nostro articolo può essere migliore.
+- **Agenzie italiane su Google Shopping:** almeno otto hanno già pubblicato una guida "cosa fare" ([S], più Boraso [A]). Sono pezzi tecnici per chi gestisce campagne; nei risultati visti nessuno parla a un negozio di Caserta o Napoli.
+- **Big, numeri disponibili:** nessuna views nuova nella finestra. Gli elenchi vidIQ aperti sono gli stessi del report scorso, quindi non li ripeto come novità.
 
 ### Gap da sfruttare
-1. **La persona che risponde come vantaggio della piccola impresa.** I big parlano di AI per fare di più (Martell, la classifica degli usi) o di "rimettere le persone" (Sutherland), ma nessuno lo traduce per un negozio o uno studio di Caserta, dove la persona che risponde *c'è già*. Il messaggio di Antonio sta nel mezzo: l'AI toglie il lavoro ripetitivo, la persona resta dove il cliente decide. È il prossimo articolo (Piano blog).
-2. **Gli orari delle feste.** Contenuto utile, senza storie e senza dati, che va fatto prima del 24/12: dove aggiornare gli orari (profilo Google, messaggio di assenza di WhatsApp Business, sito, social). Carosello 3.
-3. **Intenzioni, non buoni propositi, per un'attività locale.** Bloom ha reso famosa la formula a fine 2025 (evergreen sotto); per le PMI nessuno la usa. Carosello 2 e chiusura della newsletter.
-4. **Da non inseguire:** un quinto articolo sulla voce (topic 13); "GEO Napoli"; "chatbot WhatsApp per PMI" generico (c'è già l'articolo del 16/11); voucher AI e cifre WhatsApp in euro senza fonte.
+1. **Google Shopping spiegato a chi ha un negozio, non a chi fa campagne.** Tesi di Antonio: se un canale solo può sparire in due settimane, quel canale non è un sistema.
+2. **Il dato Istat letto per chi ha meno di 10 addetti.** La rilevazione non li comprende. Dirlo è onesto e quasi nessuno lo fa nei pezzi letti.
+3. **Il 2027 senza propositi, per un'attività locale.** I big parlano a singoli e startup. Una versione per bottega o studio (un obiettivo, un'abitudine, una cosa da evitare) è libera.
+4. **Da non inseguire:** un altro pezzo su budget 2027, servizio clienti o bilancio di fine anno in forma di guida (già coperti); "GEO Napoli"; le tecniche di Performance Max.
 
 ### Trend emergenti
 
 | Tema | Cosa risulta | Stato della verifica |
 |---|---|---|
-| **Rinunciare per scegliere** | Hormozi, "You cannot have it all. You have to make trades." (06/12, 26.044); "Do only one thing + do it for a very long time = getting whatever you want" (06/12, 15.982) | [A, vidIQ copia 09/12] |
-| **Il prezzo di esporsi** | Montemagno, "Essere Odiato Da Un Branco Di Idioti È Il Prezzo Da Pagare Per Non Essere Uno Di Loro" (10/12, 14 min) | [A, elenco Rephonic]; episodio non ascoltato |
-| **Persone contro self-service** | Sutherland, "Just bring back human beings" (02/12, stampa 05/12) | [A] articolo letto |
-| **AI: quali usi hanno senso** | Martell, "Ranking the best use cases for AI in business" (07/12) | [A, vidIQ]; video non visto, classifica non nota |
-| **Esperimenti a tempo** | Montemagno, "Ho Lanciato Una Startup in 7 Giorni" (08/12) | [A, elenco Rephonic] |
-| **Bilancio e anno nuovo** | Hormozi, "Every Business Lesson That Made Me…" (06/12); evergreen di Bloom "6 Intentions for 2026" (31/12/2025) | [A] |
+| **AI nelle imprese, salto del 2026** | 29,5% totale; PMI 28,7% contro 68,0% delle grandi. Tra chi la usa: analisi di testi 81,4%, generazione di immagini, video o suoni 51,0% (Istat) | [A] Statreport e [comunicato ripreso da Agenzia Opinione](https://www.agenziagiornalisticaopinione.it/opinionmix/istat-imprese-e-ict-anno-2026/) |
+| **Più AI, meno analisi dei dati** | Le imprese che analizzano i dati scendono dal 42,7% al 35,2% mentre l'AI quasi raddoppia ([Data Manager](https://www.datamanager.it/2026/12/istat-2026-ai-analisi-dati-imprese-italiane/)) | [A] Il dato è certo; il perché no: Istat non prova una causa |
+| **Dipendere da un solo canale** | Shopping sospeso in Italia; Google parla di rimozione "temporanea" e prevede una nuova versione europea a gennaio 2027, senza data per l'Italia | [A] Due fonti concordi. **Non si sa chi ha chiesto il provvedimento** né se un giudice l'abbia accolto |
+| **Esperimenti al posto dei propositi** | Hudson/Bartlett (17/12), Bloom (16/12), Godin (13/12) | [A] |
+| **Lasciar andare ciò in cui si è investito troppo** | Skande (15/12), Godin "And all the things that come with it" (20/12) | [A]; Godin letto solo nell'elenco |
+| **Il cliente paga anche il pensiero che gli togli** | Welsh (19/12) | [A] |
 
 ---
 
 ## Cosa pubblicano i big questa settimana
 
-> Finestra 07/12–14/12/2026. Views solo dove la fonte le riporta. Quando il pezzo non è stato aperto, "Tesi e struttura" è dedotta dal titolo e lo dico.
+> Finestra 14/12–21/12/2026. Views solo se presenti nella fonte (in questo run: nessuna per i pezzi della finestra). Quando il pezzo non è stato aperto, la tesi è dedotta dal titolo o dalla descrizione e lo dico.
 >
-> **Nomi aggiunti questa settimana:** Chris Do (The Futur): nessun contenuto con data trovato (solo pagine-argomento di Rosetta senza date) [S]. Octopus Energy non è un creator, ma entra come esempio citato da Sutherland.
+> **Nomi aggiunti questa settimana:** **Joe Hudson** (coach, Art of Accomplishment), ospite di Bartlett. **Mark Manson** ritentato: il feed del podcast non si è aperto.
 
 ### Italia
 
 | Autore | Formato | Titolo o prima riga | Data | Views | Tesi e struttura | Cosa prende Antonio |
 |---|---|---|---|---|---|---|
-| **Marco Montemagno** | Podcast/video | "Essere Odiato Da Un Branco Di Idioti È Il Prezzo Da Pagare Per Non Essere Uno Di Loro" ([Rephonic](https://rephonic.com/podcasts/marco-montemagno-il-podcast)) [A, elenco] | 10/12 | non presenti | Dal titolo: frase-tesi con un costo da accettare. 14 minuti. Non ascoltato. | La formula "X è il prezzo da pagare per non essere Y" per il contenuto umano A (mettere la faccia), con parole senza insulti. |
-| **Marco Montemagno** | Podcast/video | "Ho Lanciato Una Startup in 7 Giorni" [A, elenco] | 08/12 | "Popular", nessuna cifra | Dal titolo: esperimento con durata dichiarata (formula 7 della mappa). 18 minuti. | L'esperimento a tempo per il titolo 24 della mappa ("Ho usato l'AI per [N] giorni…"), solo se Antonio lo fa davvero. |
-| **Marco Montemagno** | Podcast/video | "Vuoi Aprire Un Business Dopo L'Università? Guarda Questo Video" [A, elenco] | 06/12 | "Popular", nessuna cifra | Formula "se sei / se vuoi X, guarda questo". 49 minuti. | Variante locale: "Vuoi aprire un'attività a Caserta nel 2027? Prima fatti queste 3 domande" (post o reel, senza parti personali). |
-| **Luca Mazzucchelli** | Podcast | **Non verificato per la finestra.** L'elenco Rephonic disponibile è una copia del 07/12 e si ferma al 04/12 ("Piano A", già nel report scorso); Podnews non carica gli episodi. | — | — | — | Ricontrollare. |
-| **Raffaele Gaito, Marcello Ascani** | Podcast | **Non verificato** (Rephonic non aperto in questo run). | — | — | — | — |
-| **20/80 di WeAreMarketers** | Newsletter | Copia Reletter del 07/12: ultimo numero "Cambridge ha scelto te" ("9 giorni fa"), già nei report. **Numeri del 07–14/12 non verificati.** ([Reletter](https://reletter.com/publications/2080-di-wearemarketers)) [A, elenco] | — | — | — | — |
-| **Andrea Bottoni, Dario Vignali** | Substack, YouTube | **Non verificato**: la ricerca non restituisce contenuti datati della settimana e le pagine vidIQ non si sono aperte. | — | — | — | Terza settimana senza dati: provare Rosetta o OutlierKit la prossima volta. |
-| **Diegoli, Skande, Bandiera, Cosentino, Camisani Calzolari** | — | **Non cercati per tempo in questo run.** | — | — | — | — |
+| **Riccardo Scandellari (Skande)** | Articolo blog | ["Il tuo passato non ha diritto sul tuo futuro"](https://www.skande.com/il-tuo-passato-202612.html) [A]. Prima riga: "Una delle frasi più pericolose che in passato mi sono detto è: 'Ormai ci ho investito troppo, non si torna più indietro'." | 15/12 | — | **Hook:** una frase detta a sé stesso. **Storia:** solo esempi generali (un lavoro, un progetto, un investimento). **Lezione:** coerenza non vuol dire immobilità; chiediti se rifaresti oggi la stessa scelta. **CTA:** libro e commenti. | L'apertura con la frase che ci si ripete. Antonio può fare meglio mettendo un episodio vero dove Skande resta generico (contenuto umano B). |
+| **Skande** | Articolo blog | ["Nessuno ti sta aspettando"](https://www.skande.com/nessuno-ti-sta-aspettando-202612.html) [A] | 10/12 (poco prima della finestra) | — | **Hook:** nessuno aspetta il tuo prossimo post. **Storia:** i suoi inizi, scrivere senza garanzie. **Lezione:** il silenzio iniziale ti lascia sbagliare. **CTA:** pubblica lo stesso; libro. | La spinta giusta per chi vuole iniziare con i video a gennaio (Reel 5). |
+| **Marco Montemagno** | Podcast/video | "Come Far Crescere Il Tuo Business Con L'AI Anche Se Non Ti Fidi" ([feed](https://anchor.fm/s/13d94c8/podcast/rss)) [A, elenco] | 19/12 | — | Dalla descrizione: un formatore usa agenti AI per trasformare anni di lezioni registrate in contenuti social e un videocorso. 41 minuti, non ascoltato. | L'idea "hai già il materiale": foto, vocali e preventivi di un'attività sono contenuti da riordinare. |
+| **Marco Montemagno** | Podcast/video | "Il Mercato Del Lavoro È Completamente Fermo (Ecco Cosa Puoi Fare)" [A, elenco] | 15/12 | — | Dal titolo: problema netto + promessa tra parentesi. 19 minuti, non ascoltato. | Solo la formula "situazione bloccata (ecco cosa puoi fare)". |
+| **Marco Montemagno** | Podcast/video | "Cosa Non Ti Dicono Sul Franchsing" (scritto così nella fonte) [A, elenco] | 13/12 | — | Dalla descrizione: un ristoratore di Bologna vuole aprire in franchising, Montemagno e Vincenzo Ferrieri guardano i numeri. 59 minuti. | Il formato "un'attività vera, i suoi numeri, un parere in diretta": una Diagnosi in video, con un titolare che accetta. |
+| **Raffaele Gaito** | Podcast | "L'IA sta per stravolgere team e organizzazioni?" ([Apple Podcasts](https://podcasts.apple.com/in/podcast/raffaele-gaito-il-podcast/id1451098002)) [A, elenco] | metà dicembre ("6 giorni fa", data esatta non indicata) | — | Dalla descrizione: gerarchie complesse e ruoli che diventano superflui. 15 minuti. | Tema da aziende grandi: poco utile alle PMI di Antonio. |
+| **Raffaele Gaito** | Podcast | "Se l'IA non ti porta risultati, stai facendo questo errore" [A, elenco] | 09/12 (poco prima della finestra) | — | Dalla descrizione: il problema è l'approccio e la cultura, non la tecnologia. | Conferma "prima il sistema, poi lo strumento". Si lega al calo dell'analisi dati (carosello 1). |
+| **20/80 di WeAreMarketers** (Vignali) | Newsletter | ["Non aprire quella porta (ma questa mail sì)"](https://wearemarketers.substack.com/p/google-boicotta-il-natale) [A] | 05/12 (fuori finestra) | — | Notizia su Google Shopping → "effetto porta" e memoria → notizie → sponsor. Tesi: contenuti organici, liste email proprie, campagne vicine alle scadenze di spedizione. | La stessa notizia, ma per il negoziante. I numeri del 12/12 e del 19/12 **non sono stati trovati**. |
+| **Andrea Bottoni, Dario Vignali, Marcello Ascani** | YouTube, podcast, Substack | **Nulla di verificabile nella finestra.** Nel [feed del podcast di Vignali](https://feeds.megaphone.fm/dariovignali) [A] l'ultimo episodio è del 09/09; nell'[elenco di Ascani](https://podcasts.apple.com/it/podcast/marcello-ascani-podcast/id1830952526) [A] del 27/09. I video su YouTube non sono controllabili. | — | — | — | Quarta settimana senza dati YouTube di Bottoni e Vignali. |
+| **Luca Mazzucchelli** | Podcast | **Non verificato:** il [feed](https://www.spreaker.com/show/1238441/episodes/feed) disponibile si ferma al 04/12. | — | — | — | — |
+| **Diegoli** | Newsletter | **Non verificato:** le pagine non si sono aperte. | — | — | — | — |
+| **Bandiera, Cosentino, Camisani Calzolari** | — | **Non cercati in questo run.** | — | — | — | — |
 
 ### USA e Regno Unito
 
 | Autore | Formato | Titolo o prima riga | Data | Views | Tesi e struttura | Cosa prende Antonio |
 |---|---|---|---|---|---|---|
-| **Rory Sutherland** | Rubrica Spectator | ["Just bring back human beings"](https://www.spectator.com.au/2026/12/just-bring-back-human-beings/) [A] | 02/12 online, 05/12 in stampa (appena prima della finestra; nel report scorso era solo un titolo) | — | **Hook:** riprende la sua rubrica precedente sulla compressione dei salari. **Argomento:** spendere soldi è diventato faticoso, perché self-service e moduli online hanno spostato il lavoro sul cliente. **Storia:** l'acquisto di un'auto della moglie, circa 14 ore di moduli online. **Lezione:** le aziende non dovrebbero imitare Amazon; Octopus Energy pubblicizza il fatto che risponde una persona. È scettico sulle promesse dell'AI di riportare un servizio telefonico decente entro il 2035. | Base dell'articolo della settimana e del Reel 3. Citare la tesi e l'esempio Octopus con la fonte; non usare le 14 ore come statistica. |
-| **Alex Hormozi** | Video lungo | "Every Business Lesson That Made Me a Centi-Millionaire" ([vidIQ](https://vidiq.com/youtube-stats/channel/@alexhormozi/videos/)) [A, elenco] | 06/12 | 187.705 (09/12) | Formula "tutte le lezioni che mi hanno portato a [risultato]". 45 minuti. Non visto. | La forma "tutte le lezioni che…" per il bilancio dell'anno (contenuto umano B), **senza** il risultato economico nel titolo. |
-| **Alex Hormozi** | Short YouTube | "You cannot have it all. You have to make trades." (06/12, 26.044) · "Do only one thing + do it for a very long time = getting whatever you want" (06/12, 15.982) · "Diminishing returns are still returns." (06/12, 12.452) · "Squeeze your pipeline when the calendar is full, too." (07/12, 22.228) · "Stop selling out of your own wallet." (07/12, 31.191) · "I will not get into a business with less than 80% gross margins." (08/12, 51.988) · "The key to everything:" (08/12, 15.041) · "Focus first on what people do, not why you think they do it." (08/12, 4.788) [A, vidIQ copia 09/12] | 06–08/12 | indicate | Una frase-tesi per short. Dal 09/12 in poi non visibile. | "Non puoi avere tutto" → contenuto umano C. "Una cosa sola, per tanto tempo" → Reel 5 sul brand. "Stop selling out of your own wallet" (non decidere il prezzo in base a quanto spenderesti tu) → spunto per un post sul prezzo. |
-| **Dan Martell** | YouTube | "Ranking the best use cases for AI in business" ([vidIQ](https://vidiq.com/youtube-stats/channel/@danmartell/)) [A] | 07/12 | 10.350 in circa 26 ore | Classifica (formato "ranking"). Contenuto non visto. | Il formato classifica per il Reel 4 e il carosello 1: "gli usi dell'AI in un negozio, dal più utile al più inutile", con la classifica di Antonio. |
-| **Mel Robbins** | Podcast | "What Nobody Tells You About Grief & Loss: How to Heal After Losing Someone You Love" (circa 12/12) · "#1 Brain Scientist: How to Activate 100% of Your Brain…" (circa 10/12) · "How to Manifest More Luck, Joy, and Opportunity in Your Life" (circa 07/12) ([Apple Podcasts](https://podcasts.apple.com/podcast/1646101002)) [A, elenco con date relative al 13/12] | 07–12/12 (circa) | non presenti | Ospite + promessa ("come…", "quello che nessuno ti dice"). | Solo la formula "quello che nessuno ti dice su…" (già in mappa). Lutto e manifestazione: fuori dal tono di Antonio. |
-| **Ali Abdaal** | YouTube | **Nessun video tra il 01/12 e l'08/12** sulla copia vidIQ dell'08/12: l'ultimo è "i'm begging you to start a YouTube channel" (30/11, ora 190.935). ([vidIQ](https://vidiq.com/youtube-stats/channel/@aliabdaal/videos/)) [A] | — | — | — | — |
-| **Steven Bartlett** (Diary of a CEO) | Podcast video | **Nulla di visibile dopo il 03/12** sulla copia vidIQ dell'08/12 (la pagina elenca solo i video più visti). [A] | — | — | — | — |
-| **Seth Godin** | Blog | **Post del 07–14/12 non verificati**: si è aperta solo la seconda pagina dell'elenco (26/11–04/12, già nei report) ([elenco](https://seths.blog/author/seth-godin/page/2/)) [A]. | — | — | — | — |
-| **Justin Welsh** | Saturday Essay | **Non verificato**: la home non elenca i saggi, la pagina "Essays" non si è aperta. Il saggio del 12/12, se esiste, non è stato visto. | — | — | — | — |
-| **GaryVee, Codie Sanchez, Jun Yuh, Sahil Bloom (nuovi), April Dunford, Mark Ritson, Ann Handley, Paul Graham, Morgan Housel, Jasmin Alić** | — | **Nulla di verificabile nella finestra** o non cercati per tempo. | — | — | — | — |
+| **Justin Welsh** | Saturday Essay | ["Your work is only half of it."](https://justinwelsh.me/essays/other-half/) [A] | 19/12 | — | **Hook:** 2017, due nuovi assunti che si lamentano. **Storia:** un manager risolve il problema da solo e gli toglie il pensiero; lui smette di controllarlo e lo fa crescere. **Lezione:** il cliente paga anche il tempo e la testa che gli fai risparmiare. **CTA:** cosa perderebbe il tuo miglior cliente passando a un concorrente? | Post testo 2: la domanda finale vale per ogni studio o artigiano che si sente dire "costi troppo". |
+| **Justin Welsh** | Saturday Essay | ["My metrics went down the drain."](https://justinwelsh.substack.com/p/my-metrics-went-down-the-drain) [A] | 12/12 (poco prima della finestra) | — | **Hook:** un infortunio alla schiena. **Storia:** tre giorni in ospedale senza dashboard, e il lavoro va avanti. **Lezione:** i numeri servono per imparare, poi molti non cambiano più le decisioni. **CTA:** nessuna. | La domanda "quale numero guardi ogni giorno senza che cambi niente?" per una storia futura. |
+| **Sahil Bloom** | Newsletter | ["The 2027 Annual Planning Guide"](https://sahilbloom.substack.com/p/the-2027-annual-planning-guide) [A] | 16/12 | — | Obiettivo grande → tappe → sistemi quotidiani → "anti-obiettivi" (risultati da evitare). Poi tre livelli per ogni abitudine (ottimo, base, minimo) e un controllo al mese. **CTA:** PDF gratuito. | L'anti-obiettivo, quasi mai usato dalle PMI: carosello 2. |
+| **Steven Bartlett** (con Joe Hudson) | Podcast video | ["Joe Hudson on why New Year's resolutions fail, the emotions we avoid and changing through experiments"](https://stevenbartlett.com/doac/episodes/joe-hudson-new-years-goals-emotions/) [A, scheda dell'episodio] | 17/12 | non presenti | **Hook:** Bartlett porta il suo proposito in una busta chiusa, aperta a metà episodio. **Tesi:** i propositi nascono dal "dovrei"; meglio provare più strade e vedere cosa resta. 2 ore e 3 minuti. | L'espediente della busta è un'ottima idea da reel. La tesi sostiene il contenuto umano C. |
+| **Steven Bartlett** | Podcast video | Jeremiah Johnston, sul Gesù storico e la Sindone ([elenco](https://stevenbartlett.com/doac/episodes/)) [A, elenco] | 14/12 | — | — | Fuori tema. |
+| **Alex Hormozi** | Podcast The Game | "Growing a Business Isn't Hard, It's Just Misunderstood \| Ep 1022" ([Apple Podcasts](https://podcasts.apple.com/us/podcast/the-game-with-alex-hormozi/id1254720112)) [A, elenco] | circa 18/12 | — | Dalla descrizione: sei aree per trovare il vincolo che frena l'attività. 38 minuti, non ascoltato. | È la logica della Diagnosi: prima il blocco, poi la cura. |
+| **Alex Hormozi** | Podcast The Game | "Do Not Promise More Than Your Service Can Deliver \| Ep 1021" [A, elenco] | circa 16/12 | — | Dalla descrizione: dare più del promesso batte promettere troppo. 3 minuti. | Frase-tesi per un reel sulle promesse in bio e nei preventivi. |
+| **Gary Vaynerchuk** | Articolo Substack | ["You Don't Eliminate Uncertainty, You Embrace Uncertainty"](https://garyvee.substack.com/p/you-dont-eliminate-uncertainty-you) [A] | 18/12 | — | Domande dei follower e risposte per blocchi (incertezza, controllo, ripartire dopo un fallimento). **CTA:** scrivigli su Instagram; libro. | Il formato: tre domande vere ricevute in chat, tre risposte. |
+| **Seth Godin** | Blog ([elenco](https://seths.blog/) [A]) | ["The leverage ladder"](https://seths.blog/2026/12/the-leverage-ladder/) [A] (15/12) · "The selector myth" (14/12) · "What's the interface?" (16/12) · "Ugly fonts" (17/12) · "Information density" (18/12) · "Your greatest teacher" (19/12) · "And all the things that come with it" (20/12) | 14–20/12 | — | "The leverage ladder": per un buon sugo servono prima pomodori migliori, non il piano a induzione; le scelte che contano chiedono intuito, più che soldi. | Reel 4: l'esempio del sugo, a Napoli, si racconta da solo. Va citato l'autore. |
+| **Seth Godin** | Blog | ["Architecting the hole"](https://seths.blog/2026/12/architecting-the-hole/) [A] | 13/12 (appena prima della finestra) | — | Se il "buco" ha la misura giusta riesci a riempirlo; se è troppo grande molli. | Reel 5. |
+| **Mark Ritson** | Webinar | ["Ritson's Top 10 Marketing Moments of 2026"](https://minimba.com/webinars/ritson-top10-2026) [A, pagina di presentazione] | 15/12 | — | Promette di ribaltare i giudizi su campagne amate e derise. L'elenco non è nella pagina. | Il formato "la campagna che tutti hanno amato e che per me non ha funzionato". |
+| **Rory Sutherland** | Rubrica Spectator | ["How best to convert money into happiness"](https://www.spectator.com.au/2026/12/how-best-to-convert-money-into-happiness/) [A] | 12/12 (poco prima della finestra) | — | **Hook:** lo studio del 1993 dell'economista Waldfogel sul valore perso con i regali. **Esempi:** oggetti usati ogni giorno. **Lezione:** rende di più ciò che dura o si vive insieme. | Idea per un buono "esperienza" di negozi e ristoranti. Per l'Epifania, non come articolo. |
+| **Dan Martell, Ali Abdaal** | YouTube, podcast | **Nulla di visibile nella finestra.** Podcast di Martell: ultimo episodio "These Are the Best AI Tools in 2026", 07/12 [A, elenco]. | — | — | — | — |
+| **Mel Robbins** | Podcast | **Non verificato.** Il feed trovato non sembra quello ufficiale (più episodi datati lo stesso giorno): non lo uso. | — | — | — | — |
+| **Codie Sanchez, Morgan Housel, April Dunford, Ann Handley** | — | Cercati, **nessun contenuto proprio con data nella finestra**. | — | — | — | — |
+| **Jun Yuh, Paul Graham, Jasmin Alić** | — | **Non cercati in questo run.** | — | — | — | — |
 
 ### Evergreen non ancora nei report
-1. **Sahil Bloom, "6 Intentions for 2026"**, newsletter del 31/12/2025 ([link](https://www.sahilbloom.com/newsletter/6-intentions-for-2026) [A]). **Prima riga:** "Welcome to the final day of 2025. Happy New Year!" **Struttura:** hook "intenzioni al posto dei buoni propositi, che sono pii desideri" → sei intenzioni, ognuna con titolo, spiegazione e un impegno in una riga ("Make peace with being disliked", "Chop wood and carry water"…) → chiusura "The Power of One Year" e domanda "Who's with me?". **Per Antonio:** lo schema "intenzioni, non propositi" per la newsletter di fine anno e per il carosello 2, con intenzioni sue e per le attività locali.
-2. **Sahil Bloom, "The 25 Best Ideas of 2025"** (dicembre 2025, [link](https://www.sahilbloom.com/newsletter/the-25-best-ideas-of-2025)) [S]. Formula "le N idee migliori dell'anno": una variante del bilancio che non richiede storie personali. Antonio può farne "Le 10 idee che ho usato di più con le PMI nel 2026", ma solo con idee che ha usato davvero.
+1. **Andrea Bottoni, ["Come costruire un business nel 2026 quando tutti possono dire le stesse cose"](https://andreabottoni.substack.com/p/come-costruire-una-tribu-che-non)** (Substack, 27/03/2026) [A]. **Prima riga:** "La mattina del 18 Marzo 2017 io e Dario lanciavamo Facebook Advanced". **Struttura:** data precisa e lancio riuscito → confronto con oggi, con i suoi numeri (contatti più cari, decisioni d'acquisto più lente) → tre pilastri → la voce personale come moltiplicatore → newsletter e lista d'attesa. **Per Antonio:** l'apertura "il giorno X facevo Y, oggi non funzionerebbe più", se ha una data sua.
+2. **Sahil Bloom, ["The Personal Annual Review"](https://sahilbloom.substack.com/p/the-personal-annual-review-598)** (09/12/2026) [A]. **Sette domande** di fine anno: su cosa ho cambiato idea, cosa mi ha dato energia, cosa me l'ha tolta, quali zavorre trascino, cosa non ho fatto per paura, successi e fallimenti, cosa ho imparato. **CTA:** PDF e farlo con un amico. **Per Antonio:** la prima domanda basta per un articolo intero (contenuto umano A).
 
 ---
 
 ## Contenuti umani della settimana
 
-### 1) Cosa hanno pubblicato i big (07/12–14/12)
+### 1) Cosa hanno pubblicato i big (14/12–21/12)
 
 | Titolo esatto | Creator | Data | Views | Famiglia (mappa) | Formula |
 |---|---|---|---|---|---|
-| Essere Odiato Da Un Branco Di Idioti È Il Prezzo Da Pagare Per Non Essere Uno Di Loro | Montemagno [A, elenco] | 10/12 | — | 8. Autostima, paura del giudizio | **Nuova:** "X è il prezzo da pagare per non essere Y". È parente della formula "due costi a confronto" segnalata il 07/12, ma qui il costo si *accetta* invece di confrontarlo |
-| Vuoi Aprire Un Business Dopo L'Università? Guarda Questo Video | Montemagno [A, elenco] | 06/12 | — | 3 e 11 (consigli a chi inizia) | Formula 4 ("se sei / se vuoi X, guarda questo") in forma di domanda |
-| Ho Lanciato Una Startup in 7 Giorni | Montemagno [A, elenco] | 08/12 | — | 12. Esperimenti con tempo dichiarato | Formula 7 |
-| Every Business Lesson That Made Me a Centi-Millionaire | Hormozi [A, vidIQ] | 06/12 | 187.705 (09/12) | 1. Lezioni (tutte insieme) | Variante della formula 3: "Tutte le lezioni che mi hanno portato a [risultato]" |
-| You cannot have it all. You have to make trades. | Hormozi [A, vidIQ] | 06/12 | 26.044 | 7 / 9. Scelte, soldi e scelte di vita | Frase-tesi negativa ("non puoi…, devi…") |
-| Do only one thing + do it for a very long time = getting whatever you want | Hormozi [A, vidIQ] | 06/12 | 15.982 | 4. Abitudini / 1. Lezioni | **Nuova:** l'equazione "X + Y = Z" nel titolo |
-| What Nobody Tells You About Grief & Loss… | Mel Robbins [A, elenco] | circa 12/12 | — | **Fuori dalle 14 famiglie:** lutto e perdita (la più vicina è la 2, il senso) | "Quello che nessuno ti dice su…" (già in mappa) |
-| How to Manifest More Luck, Joy, and Opportunity in Your Life | Mel Robbins [A, elenco] | circa 07/12 | — | Manifestazione: la mappa la mette tra le cose che **non** funzionano per Antonio | "Come…" + promessa |
+| Il tuo passato non ha diritto sul tuo futuro | Skande [A] | 15/12 | — | 7. Cambiare vita, scelte | **Nuova:** "[Una cosa astratta] non ha diritto su [un'altra]" |
+| Joe Hudson on why New Year's resolutions fail, the emotions we avoid and changing through experiments | Bartlett [A, scheda] | 17/12 | — | 4. Abitudini / 12. Esperimenti | "Perché [cosa che fanno tutti] non funziona" |
+| Your work is only half of it. | Welsh [A] | 19/12 | — | 1. Lezioni (di lavoro) | Frase-tesi con il punto, già segnalata per Welsh |
+| You Don't Eliminate Uncertainty, You Embrace Uncertainty | GaryVee [A] | 18/12 | — | 8. Paura, sicurezza | **Nuova:** "Non si [elimina] X, si [accetta] X" |
+| And all the things that come with it | Godin [A, elenco] | 20/12 | — | 7. Scelte | Titolo allusivo: da adattare, per Antonio non funziona |
+| Your greatest teacher | Godin [A, elenco] | 19/12 | — | 5. Abilità non insegnate | Titolo allusivo |
+| The 2027 Annual Planning Guide | Bloom [A] | 16/12 | — | 4. Abitudini | "Guida a [anno]" |
+| Il Mercato Del Lavoro È Completamente Fermo (Ecco Cosa Puoi Fare) | Montemagno [A, elenco] | 15/12 | — | 9. Soldi e scelte di vita (dal titolo) | Situazione bloccata + "(ecco cosa puoi fare)" |
 
-**Bottoni, Vignali, Ascani, Mazzucchelli, Abdaal, Bartlett: nessun contenuto umano verificato nella finestra.** Per Bottoni, Vignali, Ascani e Mazzucchelli le fonti non si sono aperte o erano ferme a prima del 07/12: la settimana è "non verificata", non "vuota". Abdaal e Diary of a CEO non mostrano video nuovi fino all'08/12; dopo non è visibile. Martell ha pubblicato solo un video sull'AI (non umano).
+**Appena prima della finestra, utili come formula:** "Nessuno ti sta aspettando" (Skande, 10/12, famiglia 8); "My metrics went down the drain." (Welsh, 12/12, famiglia 6); "The Windows of Life" (Bloom, [02/12](https://sahilbloom.substack.com/p/the-windows-of-life) [A], famiglia 2: quali occasioni tornano e quali no).
+
+**Bottoni, Vignali, Ascani, Mazzucchelli, Abdaal, Martell: nessun contenuto umano verificato nella finestra**, per i limiti detti sopra. Di Hormozi si vedono solo i due episodi del podcast, che parlano di business.
 
 **Formule nuove da aggiungere alla mappa** (segnalazione, la mappa non la tocco):
-1. **Il prezzo da accettare:** "[Una cosa sgradevole] è il prezzo da pagare per non essere [come gli altri]" (Montemagno). In italiano per Antonio senza insulti: "Farsi giudicare è il prezzo per non restare fermi".
-2. **L'equazione:** "X + Y = Z" (Hormozi). Funziona per i reel frase-tesi e le copertine dei caroselli.
-3. **Intenzioni al posto dei propositi** (Bloom, evergreen): "N intenzioni per il [anno]".
-4. **La classifica** (Martell, "Ranking…"): già usata dai big per strumenti e abitudini; non è nella mappa come formula.
+1. **La frase pericolosa** (apertura di Skande): "Una delle frasi più [aggettivo] che mi sono detto è…".
+2. **"Non si elimina X, si accetta X"** (GaryVee).
+3. **"X non è difficile, è capito male"** (Hormozi, "Growing a Business Isn't Hard, It's Just Misunderstood"). Buona per brand e posizionamento.
+4. **La domanda di fine anno:** "Su cosa ho cambiato idea quest'anno" (Bloom).
 
 ### 2) Tre contenuti umani per Antonio questa settimana
 
-> Semi disponibili: solo **id 4** (breve, tipo `umano`, già in reel in `storia-in-attesa.md`, in attesa di ok). Nessun episodio, età, cifra o lettura va inventato: dove manca c'è il segnaposto.
+> Nessun episodio, età, cifra o lettura è inventato: dove manca c'è il segnaposto. Il contenuto C usa un seme che c'è già; A e B hanno bisogno di una risposta.
 
-**A. Reel: "Farsi giudicare è il prezzo per non restare fermi"**
-- **Formato:** reel 30–45 secondi a camera, frase-tesi + breve storia.
-- **Famiglia:** 8 (paura del giudizio). Risponde al titolo 7 della mappa ("La prima volta che ho messo la faccia in un video"), non ancora usato.
-- **Riferimento:** Montemagno, "Essere Odiato Da Un Branco Di Idioti È Il Prezzo Da Pagare Per Non Essere Uno Di Loro" (10/12); formula nuova "il prezzo da accettare", con parole di Antonio e senza insulti.
-- **Hook (3 secondi):** "La prima volta che ho messo la faccia in un video, [TUA STORIA: cosa temevi]."
-- **Domanda per Antonio:** *Ricordi la prima volta che hai pubblicato un video o un post con la tua faccia per il lavoro? Cosa temevi (il giudizio di chi ti conosce, dei clienti, della famiglia)? È successo qualcosa dopo (un commento, una battuta, un silenzio, un cliente arrivato)? E perché hai continuato?* [TUA STORIA: …]
-- **Seme esistente:** no. Va chiesto (è anche un buon seme per la routine del martedì).
+**A. Articolo: "La cosa su cui ho cambiato idea nel 2026"**
+- **Formato:** articolo categoria Personali (900–1.300 parole), da cui escono post testo 1 e newsletter. **Famiglia:** 1. Versione ridotta del titolo 3 della mappa ("[N] lezioni del mio 2026"): una lezione invece di molte, perché la lista è stata chiesta tre volte senza risposta.
+- **Riferimento:** Bloom, prima domanda della "Personal Annual Review" (09/12); bilancio dell'anno, formula 3 della mappa.
+- **Prima frase:** "A gennaio ero convinto che [TUA STORIA: la convinzione]. A dicembre non lo penso più."
+- **Domanda per Antonio:** *Qual è una cosa sul tuo lavoro (clienti, prezzi, AI, video, pubblicare) che a gennaio 2026 davi per certa e oggi no? Cosa è successo in mezzo? Cosa fai di diverso adesso?* [TUA STORIA: …]
+- **Seme esistente:** no. Basta un vocale di due minuti.
 
-**B. Articolo + reel + newsletter: "Le lezioni del mio 2026 (e le intenzioni per il 2027)"**
-- **Formato:** articolo blog a punti (900–1.300 parole), + reel con le 3 lezioni più forti + newsletter (Piano email). Uscita tra il 18 e il 21/12.
-- **Famiglia:** 1. Lezioni di vita (titolo 3 della mappa, non ancora usato).
-- **Riferimento:** Hormozi, "Every Business Lesson That Made Me a Centi-Millionaire" (06/12, formula "tutte le lezioni che…", senza il risultato economico); Bloom, "6 Intentions for 2026" (evergreen, chiusura con le intenzioni).
-- **Prima frase:** "Il 2026 mi ha insegnato [N] cose. [TUA STORIA: quale l'ho capita più tardi]."
-- **Domanda per Antonio:** *Quali sono le 3–7 cose più importanti che sono successe o che hai capito nel 2026? Per ognuna una frase: cosa è successo (una scelta, un errore, un cliente anonimo, un no, un articolo che ha funzionato) e cosa hai capito. E una o due intenzioni vere per il 2027.* [TUA STORIA: …]
-- **Seme esistente:** no. **Chiesto il 30/11 e il 07/12, ancora senza risposta: ultima settimana utile.**
+**B. Reel: "Ormai ci ho messo troppo tempo"**
+- **Formato:** reel a camera, 30–45 secondi. **Famiglia:** 7 e 6. Si collega ai titoli 11 e 30 della mappa, non ancora usati.
+- **Riferimento:** Skande, "Il tuo passato non ha diritto sul tuo futuro" (15/12), apertura "la frase pericolosa", con parole nuove.
+- **Hook:** "'Ormai ci ho messo troppo tempo.' Me lo sono ripetuto per [TUA STORIA: quanto], mentre tenevo in piedi [TUA STORIA: cosa]."
+- **Domanda per Antonio:** *C'è un servizio, uno strumento, una collaborazione o un'abitudine che hai tenuto troppo a lungo solo perché ci avevi già messo tempo o soldi? Quando hai capito che andava chiusa? Cosa si è liberato dopo?* [TUA STORIA: …]
+- **Seme esistente:** no. Il seme 1 (primo progetto fallito) è già usato e i suoi dettagli non si possono dire: **serve un episodio diverso**.
 
-**C. Articolo (o post, se la storia è breve): "Non puoi avere tutto: a cosa ho rinunciato per lavorare in proprio"**
-- **Formato:** articolo blog categoria Personali (900–1.300 parole); in versione corta, post testo 1 del Piano social.
-- **Famiglia:** 7 e 9 (scelte, soldi e scelte di vita). Si collega ai titoli 12 ("Lavorare da soli: la parte di cui nessuno parla") e 20 ("Freelance o dipendente?") della mappa.
-- **Riferimento:** Hormozi, "You cannot have it all. You have to make trades." (06/12, 26.044 views); frase-tesi negativa, con parole nuove.
-- **Prima frase:** "Lavorare in proprio mi ha dato [TUA STORIA: una cosa]. Ma per averla ho lasciato andare [TUA STORIA: una cosa]."
-- **Domanda per Antonio:** *A cosa hai rinunciato davvero per fare questo lavoro (uno stipendio fisso, del tempo, un'opportunità, una città, delle relazioni)? Cosa hai avuto in cambio? Rifaresti lo scambio?* [TUA STORIA: …]
-- **Seme esistente:** solo in parte. Il seme 2 (le frasi di casa, "trovati un posto fisso") è già usato nell'articolo del 23/11; la rinuncia concreta non c'è. Va chiesta.
+**C. Reel: "Per il 2027 mi basta essere migliore di ieri"**
+- **Formato:** reel, 30–35 secondi. **Famiglia:** 4. Titolo 10 della mappa.
+- **Riferimento:** Hudson da Bartlett (17/12), "perché [cosa che fanno tutti] non funziona"; esperimenti al posto dei propositi.
+- **Hook:** "In questi giorni tutti scrivono i propositi per l'anno nuovo. Il mio è uno solo, ed è lo stesso di ogni giorno: essere migliore di ieri."
+- **Seme esistente: sì, id 4.** Il copione è già pronto come "Reel 2" in `storia-in-attesa.md`: cambia solo l'apertura, legata a Capodanno.
+- **Domanda per Antonio:** *Ti riconosci in "il mio proposito è lo stesso di ogni giorno"? Se nel 2026 c'è stato un giorno in cui il passo in più è stato piccolo ma vero, qual era?* [TUA STORIA: facoltativa; il reel sta in piedi anche senza]
 
 ---
 
 ## Piano blog
 
-**Prossimo articolo: la persona che risponde è il vantaggio della piccola impresa (e l'AI serve a liberarle tempo).**
-Non è tra i topic di `.claude/topics.json`: va aggiunto da chi gestisce il file (questo agent non lo tocca). Alternativa dentro i topic pending: il **16** ("Come un professionista di Caserta o Napoli può distinguersi online"), che però si sovrappone a `da-freelancer-a-brand-napoli-caserta` (04/12). Giudizio editoriale: **nessun volume di ricerca verificato**.
+**Prima del nuovo articolo: aggiornare `ai-imprese-campania-dati-da-dove-partire`** (dettagli nelle Opportunità urgenti).
 
-- **Keyword principale:** `assistenza clienti piccola impresa Caserta Napoli`
-- **Secondarie:** `servizio clienti PMI`, `AI e assistenza clienti negozio`, `chatbot o persona`, `customer care PMI Campania`.
-- ⚠️ Volumi non verificati: controllare con Keyword Planner o Search Console. "Servizio clienti" potrebbe avere più ricerche di "assistenza clienti": scegliere dopo il controllo.
-- **Titolo:** *Il tuo vantaggio è che risponde una persona: come usare l'AI senza perderlo (per negozi e studi di Caserta e Napoli)*
-- **Angolo:** le grandi aziende hanno spostato il lavoro sul cliente con moduli e self-service, e c'è chi oggi pubblicizza il contrario (Sutherland, Spectator, 02/12, che cita Octopus Energy). Una piccola impresa del Sud ha già quello che le grandi provano a ricomprare: una persona che conosce il cliente. L'errore è usare l'AI per imitare le grandi; il sistema giusto è usarla per togliere il lavoro ripetitivo, così la persona resta dove il cliente decide. Aggancio a Istat: un'impresa su tre che usa l'AI non indica a cosa le serve (33,4%, *Imprese e ICT 2025*, via Data Manager 01/12, dal report competitor). Ponte al motto "Non vendiamo servizi. Costruiamo sistemi."
+**Prossimo articolo: aprire un e-commerce che non dipende da un solo canale.** Topic **26** di `.claude/topics.json` (pending). Giudizio editoriale: nessun volume di ricerca verificato.
+
+- **Keyword principale:** `e-commerce PMI Caserta Napoli`
+- **Secondarie:** `creare e-commerce Campania`, `vendere online PMI Napoli`, `e-commerce piccole imprese Caserta`, `Google Shopping sospeso Italia` (attualità, con molte agenzie già presenti: usarla nel testo, non nel titolo SEO)
+- **Titolo:** *Aprire un e-commerce a Caserta e Napoli: cosa costruire prima, se un canale può sparire in due settimane*
+- **Angolo:** il 3 dicembre Google avvisa gli inserzionisti, il 16 gli annunci Shopping spariscono in Italia, a pochi giorni da Natale. Chi vendeva solo da lì si è trovato senza vetrina; chi aveva una lista clienti, un nome cercato e un negozio conosciuto aveva altre porte aperte. Un e-commerce si giudica da quante di queste porte sono tue. Ponte al motto "Non vendiamo servizi. Costruiamo sistemi."
 - **Struttura H2:**
-  1. Le grandi aziende ti fanno compilare moduli. Tu hai una persona che risponde
-  2. Cosa dice chi studia il comportamento dei clienti (Sutherland e l'esempio Octopus Energy, con fonte)
-  3. Un'impresa su tre usa l'AI senza sapere a cosa le serve: il rischio di automatizzare la cosa sbagliata
-  4. La mappa delle conversazioni: cosa può fare l'AI (orari, prenotazioni, domande ripetute) e dove deve rispondere una persona (scelta, reclamo, prezzo, fiducia)
-  5. Il passaggio di mano: come un chatbot consegna il cliente a una persona senza farlo ripartire da zero
-  6. Come dirlo ai clienti: "qui risponde una persona" come parte del brand, non come scusa
-  7. Un piano semplice per gennaio: tre cose da automatizzare e una da non automatizzare mai (scenari ipotetici, non casi cliente)
-- **Fonti:** Sutherland ([Spectator Australia, 02/12/2026](https://www.spectator.com.au/2026/12/just-bring-back-human-beings/)); Istat 33,4% (riportare come "Istat *Imprese e ICT 2025*, ripreso da Data Manager" e ricontrollare il link nel report competitor). Se esce *Imprese e ICT 2026* prima della pubblicazione, aggiornare il dato.
-- **Link interni:** `chatbot-whatsapp-ristoranti-studi-negozi-napoli-caserta`, `ai-per-pmi-caserta-napoli`, `ai-imprese-campania-dati-da-dove-partire`, `automazioni-ai-freelancer-napoli-caserta`, `costruire-pubblico-fedele-caserta-napoli`, `sistema-marketing-pmi-caserta-napoli`, `tone-of-voice-aziendale-napoli-caserta`.
-- **Attenzione alla sovrapposizione** con l'articolo chatbot del 16/11 ("quali conversazioni automatizzare e quali no"): qui l'angolo è il brand e il posizionamento, non lo strumento; l'H2 4 deve rimandare a quell'articolo invece di ripeterlo.
+  1. Il 16 dicembre una vetrina si è spenta: cosa è successo a Google Shopping in Italia
+  2. Un'impresa su cinque vende online: cosa dice Istat (e cosa non dice delle più piccole)
+  3. Prima domanda: perché dovrebbero comprare da te e non su un marketplace?
+  4. Canali in affitto e canali tuoi: annunci, social e marketplace da una parte; lista email, WhatsApp, ricerche del tuo nome dall'altra
+  5. Il minimo per partire: pochi prodotti, schede chiare, spedizioni e resi scritti bene, una persona che risponde
+  6. Tre scenari ipotetici: una bottega alimentare del casertano, un negozio di abbigliamento a Napoli, un laboratorio artigiano
+  7. I primi 90 giorni: cosa misurare e quando ha senso pagare la pubblicità
+- **Fonti:** Boraso e QuiFinanza per Google Shopping; Istat *Imprese e ICT 2026*: **20,8%** delle imprese con almeno 10 addetti ha venduto online nel 2025 (20,1% nella rilevazione precedente), valore pari al **16,6%** del fatturato complessivo (Agenzia Opinione, Statreport).
+- **Attenzione:** (1) scrivere "Google cita una richiesta di provvedimento cautelare", **non** "un giudice ha bloccato"; (2) le schede prodotto gratuite, gli annunci di testo, YouTube e Display **restano attivi**; (3) ricontrollare lo stato il giorno della pubblicazione, perché a gennaio può cambiare.
+- **Link interni:** `ecommerce-non-vende-brand-caserta-napoli` (qui si parla di *partire*, là di un negozio già aperto che non vende: rimandare, non ripetere), `costruire-pubblico-fedele-caserta-napoli`, `sito-web-o-app-pmi-caserta-napoli`, `servizio-clienti-ai-piccole-imprese-caserta-napoli`, `farsi-citare-chatgpt-ai-mode-brand-caserta-napoli`.
 
-**A seguire:** "Le lezioni del mio 2026" (contenuto umano B) tra il 18 e il 21/12, se arriva la storia; aggiornamento di `ai-imprese-campania-dati-da-dove-partire` con il 33,4% e la nota su Istat (lavoro breve, difende la keyword da Days to Connect).
+**A seguire:**
+- "La cosa su cui ho cambiato idea nel 2026" (contenuto umano A), tra il 28 e il 31/12, se arriva la risposta.
+- Topic **30**, e-commerce per artigiani campani, a gennaio: è il seguito naturale. Non prima, per non avere due articoli vicini.
 
 ---
 
@@ -173,52 +179,63 @@ Non è tra i topic di `.claude/topics.json`: va aggiunto da chi gestisce il file
 Hook da adattare. Nessun numero di risultati di Antonio: non ne ho. Ogni dato esterno chiude con la fonte.
 
 ### 5 idee Reel/TikTok
-1. **[Umano] "Farsi giudicare è il prezzo per non restare fermi"** (contenuto umano A). Hook: *"La prima volta che ho messo la faccia in un video, [TUA STORIA: cosa temevi]."* Serve la risposta alla domanda A.
-2. **[Umano] "Le 3 lezioni del mio 2026"** (dal contenuto umano B): tre frasi, una per lezione, a camera, 30–40 secondi. Esce con l'articolo. Serve la risposta alla domanda B. *Se Antonio dà l'ok alla bozza in attesa, al suo posto o in aggiunta va il reel del seme 4 ("Non ho una giornata tipo: cerco di essere migliore di ieri"), già scritto in `storia-in-attesa.md`.*
-3. **"Ti hanno mai fatto compilare un modulo per comprare qualcosa?"** Spunto Sutherland ("Just bring back human beings", 02/12, [A]). Tesi: le grandi aziende ti fanno lavorare al posto loro; nel negozio sotto casa risponde una persona, ed è un vantaggio da dire ad alta voce. Si fa subito, senza storia. Fonte a schermo.
-4. **"Gli usi dell'AI in un negozio, dal più utile al più inutile"**. Formato classifica (spunto Martell, "Ranking the best use cases for AI in business", 07/12, video non visto: la classifica è di Antonio). 4–5 usi (risposte a domande ripetute, bozze di testi, riassunti delle recensioni, prenotazioni… fino a "rispondere a un cliente arrabbiato": no). Aggancio Istat 33,4% con fonte.
-5. **"Una cosa sola, per tanto tempo"**. Il brand che ricordi ha fatto la stessa cosa per anni (spunto Hormozi, "Do only one thing + do it for a very long time…", 06/12, con parole nuove). Reel frase-tesi da 20 secondi per le attività locali; ponte a `perche-brand-non-viene-ricordato-caserta-napoli`.
+1. **[Umano] "Per il 2027 mi basta essere migliore di ieri"** (contenuto umano C). Copione già scritto, cambia l'apertura. **Serve solo l'ok.** Uscita ideale: 30/12–02/01.
+2. **[Umano] "Ormai ci ho messo troppo tempo"** (contenuto umano B). Serve la risposta alla domanda B. Uscita: tra Natale e Capodanno.
+3. **"Una vetrina di Google si è spenta. A Natale."** Hook: *"Dal 16 dicembre, se cerchi un prodotto su Google dall'Italia, non vedi più gli annunci con foto e prezzo. Se vendevi solo da lì, hai un problema più grande di Google."* Poi tre porte tue: chi ti cerca per nome, chi ti ha lasciato la mail, chi ti scrive su WhatsApp. Fonte a schermo.
+4. **"Prima dei coltelli, i pomodori."** Hook: *"Vuoi un sugo migliore? Non comprare i coltelli. Cambia i pomodori."* Per un'attività: prima del sito nuovo o della telecamera, sistema la risposta su WhatsApp, la foto del prodotto più venduto, la prima riga della bio. Spunto dichiarato: Seth Godin, "The leverage ladder" (15/12).
+5. **"Un video al giorno nel 2027? Non farlo."** Hook: *"Il proposito 'un video al giorno' di solito dura poco. Prova con uno a settimana, sulla domanda che ti fanno sempre."* Spunto Godin, "Architecting the hole" (13/12). Ponte a `short-video-aziende-caserta-napoli`. La durata è un'opinione, non un dato: non aggiungere percentuali.
 
 ### 3 caroselli
-1. **"Dove usare l'AI nella tua attività, e dove deve rispondere una persona"**: 6 slide che anticipano l'articolo della settimana (cosa automatizzare, cosa no, come passare la mano, come dirlo ai clienti). Esce con l'articolo.
-2. **"Niente buoni propositi: 5 intenzioni per la tua attività nel 2027"**: formula di Bloom (evergreen) applicata alle PMI: rispondere a tutti entro il giorno, fare una cosa sola meglio, un canale tuo, un prezzo che non si scusa, un cliente in meno ma giusto. Chiusura: "Qual è la tua? Scrivila nei commenti." Diversa dal carosello "5 domande per il bilancio" del report scorso: qui si guarda avanti.
-3. **"Orari delle feste: 4 posti da aggiornare prima del 24/12"**: profilo Google, messaggio di assenza di WhatsApp Business ("ti rispondiamo il 27 entro le 10"), sito, bio dei social. Utile adesso, senza dati.
+1. **"AI nelle imprese: Italia 29,5%, Sud e Isole 23,3%. E tu?"** Slide: il salto dal 16,4%; PMI contro grandi (28,7% e 68,0%); Sud e Isole; il dato strano, più AI ma meno analisi dei dati (dal 42,7% al 35,2%); chiusura "Prima di aggiungere uno strumento, sai già quali clienti tornano?". Nota fissa: *imprese con almeno 10 addetti, fonte Istat 2026*. Non dire che un dato è causa dell'altro.
+2. **"Il 2027 della tua attività in una pagina"**: un obiettivo, una tappa, un'abitudine settimanale, **una cosa che non vuoi che succeda** (l'anti-obiettivo di Bloom, da citare). Esempio ipotetico: più prenotazioni per un ristorante, ma senza chiudere più tardi. Chiusura: "Scrivi la quarta riga nei commenti." Diverso da "5 domande per il bilancio" (07/12) e "5 intenzioni" (14/12), perché qui c'è un modulo da compilare.
+3. **"Vendi online? 5 controlli dopo lo stop a Google Shopping"**: schede prodotto gratuite attive, dati aggiornati in Merchant Center, annunci di testo sul tuo nome, una mail ai clienti dell'anno, da dove arrivano davvero gli ordini. Esce con l'articolo.
 
 ### 2 post testo (LinkedIn / Facebook)
-1. **[Personale] "Non puoi avere tutto"** (contenuto umano C, versione corta 150–300 parole). Serve la risposta alla domanda C; senza storia non va scritto.
-2. **"Il vantaggio che le grandi aziende stanno provando a ricomprare"**: Sutherland racconta che c'è chi oggi pubblicizza il fatto che risponde una persona (Octopus Energy); in un'attività di Caserta questa cosa c'è già e spesso non la si dice. Tre modi per farla diventare parte del brand. Fonte in fondo. Nessuna parte personale necessaria.
+1. **[Personale] "La cosa su cui ho cambiato idea nel 2026"** (contenuto umano A, versione corta, 150–300 parole). Senza la risposta di Antonio non va scritto.
+2. **"Se il tuo miglior cliente andasse da chi costa meno, cosa dovrebbe ricominciare a fare da solo?"** Spunto Welsh, "Your work is only half of it." (19/12), da citare. Tesi: ti pagano anche per i pensieri che togli (ricordare la scadenza, sapere già la taglia, avvisare prima). Tre esempi come scenari: commercialista, negozio, artigiano. Compito per il lettore: scrivi la lista e mettila nel preventivo. Nessuna parte personale necessaria.
+
+### Calendario consigliato
+
+| Giorno | Contenuto | Dipende da Antonio? |
+|---|---|---|
+| Lun 21 – mar 22/12 | Reel 3 (Google Shopping) | Solo registrazione |
+| Mer 23/12 | Orari delle feste, se non già pubblicato (carosello 3 del report del 14/12) | No |
+| Lun 28/12 | Carosello 1 (Istat), insieme all'articolo aggiornato | No |
+| Mar 29/12 | Reel 2 o post testo 1 | **Sì, storia A o B** |
+| Mer 30/12 – sab 02/01 | Reel 1 (migliore di ieri); carosello 2 | **Sì, l'ok** |
+| Da lun 04/01 | Post testo 2, reel 4 e 5, carosello 3 | Solo registrazione |
 
 ---
 
 ## Piano email
 
-**Newsletter personale: "Quello che il 2026 mi ha insegnato, e le mie intenzioni per il 2027"**
-- **Perché personale:** è l'ultima newsletter prima di Natale e la lettera di fine anno è il formato dove i big sono più personali (Bloom chiude il 2025 con le sue intenzioni). Usa lo stesso materiale del contenuto umano B: **una sola risposta di Antonio alimenta articolo, reel e newsletter.**
-- **Struttura** (schema del creator report): scena breve [TUA STORIA: un momento preciso del 2026] → le lezioni in forma breve, una frase ciascuna → "le mie intenzioni per il 2027" [TUA STORIA: 2–3 intenzioni vere] → domanda finale: "Qual è la tua intenzione per il 2027? Rispondi a questa mail."
-- **Box "Due cose utili prima delle feste":** (1) il carosello sugli orari delle feste; (2) l'articolo "Il tuo vantaggio è che risponde una persona".
-- **CTA:** rispondere alla mail.
-- **Quando:** 21–22/12, dopo l'articolo.
-- **Alternativa se la storia non arriva entro il 16/12:** newsletter informativa "Chi risponde ai tuoi clienti durante le feste?" (orari aggiornati, messaggio di assenza onesto, cosa può fare un chatbot e cosa no), senza parti personali.
+**Newsletter personale: "Una cosa su cui ho cambiato idea"**
+- **Perché personale e perché una sola:** a fine anno le caselle sono piene di liste. Una lettera breve con un cambio di idea vero si legge e si presta a una risposta. Usa lo stesso materiale del contenuto umano A: **una risposta di Antonio copre articolo, post e newsletter.**
+- **Struttura:** cosa pensavo a gennaio [TUA STORIA] → cosa è successo [TUA STORIA] → cosa penso adesso, in una frase → cosa cambia per chi lavora con me nel 2027 [TUA STORIA] → domanda finale: "E tu, su cosa hai cambiato idea quest'anno? Rispondi a questa mail."
+- **Box "Utile adesso":** l'articolo sulla Campania aggiornato con i dati Istat 2026.
+- **CTA:** rispondere alla mail. **Quando:** 29–30/12.
+- **Se la storia non arriva entro il 27/12:** newsletter informativa "Una vetrina si è spenta: quante porte sono davvero tue?" (Google Shopping, canali in affitto e canali tuoi, un controllo da fare prima di gennaio), senza parti personali.
 - **Da verificare:** numero di iscritti e storico invii non visibili.
 
 ---
 
 ## Opportunità urgenti (entro 48h)
 
-1. **Entro il 15/12: le storie sono finite.** In `.claude/storie-personali.json` restano **meno di 3 storie non usate**: due con `"used": false`, ma il seme 3 è già l'articolo del 30/11; **di fatto resta il solo seme 4 (breve, tipo `umano`) e nessuna storia di tipo `lavoro`**. Nessun seme nuovo dal 23/11. Tre domande dalla mappa ("Domande per raccogliere le storie"), da rispondere anche a voce:
-   - *Le 3 cose più importanti del tuo 2026?* (Bilancio: serve per l'articolo, il reel e la newsletter di Natale; **ultima settimana utile**)
-   - *Un no detto a un cliente?* (Scelte; tipo `lavoro`, titolo 9 della mappa)
-   - *Una volta in cui hai pensato di mollare?* (Momenti difficili; tipo `umano` o `lavoro`; si lega a "Non puoi avere tutto", contenuto C)
-   Da sistemare anche il seme 3 (`"used": true` dopo l'ok sul pacchetto pubblicato), lavoro che questo agent non fa.
-2. **Entro il 15/12: ok (o modifiche) alla bozza in `storia-in-attesa.md`**, ferma dal 23/11. Finché è in attesa, la routine del martedì e del venerdì non scrive altro.
-3. **Entro il 16/12: Reel 3 + post testo 2 ("risponde una persona").** Sono pronti da scrivere: non dipendono da storie, e la fonte (Sutherland) è stata letta. Preparano l'articolo della settimana.
-4. **Entro il 16/12: carosello 3 sugli orari delle feste.** Ha senso solo prima del 24/12.
-5. **Da controllare questa settimana (non verificato in questo run):**
-   - uscita di Istat *Imprese e ICT 2026* (l'anno scorso il 15/12, data non confermata): se esce, aggiornare `ai-imprese-campania-dati-da-dove-partire` prima di Days to Connect;
-   - sportello "competenze specialistiche nelle PMI del Mezzogiorno": chiude il 21/12 o a esaurimento fondi (dal report competitor); controllare su Invitalia se ci sono ancora fondi prima di parlarne;
-   - ancora aperti dalle settimane scorse: l'inciso sulla "soglia mensile gratuita" nell'articolo chatbot del 16/11, il voucher Cloud su Invitalia, nessuna cifra WhatsApp in euro.
-6. **Da non fare:** citare cosa dicono Montemagno ("Essere odiato…") o Martell ("Ranking…"): qui ci sono solo i titoli. Di Sutherland si può citare la tesi, perché l'articolo è stato letto.
+1. **Aggiornare `ai-imprese-campania-dati-da-dove-partire` con Istat 2026.**
+   - Dati verificati nello Statreport: Italia 29,5% (era 16,4%), Sud e Isole 23,3%, regioni dal 41,9% del Trentino-Alto Adige al 17,7% della Basilicata.
+   - **Campania 22,5%: letto solo su Days to Connect.** Nello Statreport la Campania compare nella Figura 4, ma il valore non è leggibile da qui: guardare la figura prima di scriverlo.
+   - Va corretto anche il riassunto in `app/blog/page.tsx` ("circa un'impresa su dieci"). Quel numero viene da un'elaborazione I-Com su dati precedenti: va datato, non cancellato.
+   - **Correzione al report del 14/12:** suggerivo di scrivere che Istat non pubblica il dato per la Campania. Con l'edizione 2026 la nota non vale più: **non aggiungerla**.
+2. **Le storie sono finite: serve almeno una risposta.** In `.claude/storie-personali.json` restano **meno di 3 storie non usate**. Due sono segnate `"used": false`, ma il seme 3 è già l'articolo del 30/11: **di fatto resta il solo seme 4 (tipo `umano`), e nessuna di tipo `lavoro`**. Oltre alla domanda A, tre domande dalla mappa diverse da quelle già fatte:
+   - *Cosa hai smesso di fare?* (Scelte; serve anche per il contenuto B)
+   - *Il cliente che ti ha insegnato di più?* (Lavoro; anonimo o con il suo consenso, titolo 21)
+   - *Quando hai deciso di fare questo lavoro? Cosa facevi prima?* (Origini; è la storia che i big raccontano per anni e ad Antonio manca ancora)
+3. **Ok (o no) alla bozza in `storia-in-attesa.md`**, ferma da 28 giorni. Proposta per chiuderla: **ok al Reel 2** con l'apertura di Capodanno, **scartare il Reel 1**, che racconta la stessa storia dell'articolo del 30/11. Finché resta aperta, la routine del martedì e del venerdì non scrive altro.
+4. **Reel 3 su Google Shopping** entro il 22/12: dopo Natale perde metà della forza. Le fonti sono lette.
+5. **Orari delle feste** entro il 23/12: profilo Google, messaggio di assenza di WhatsApp, sito, bio.
+6. **Sportello "Sviluppo competenze" per le PMI del Sud: chiude oggi, 21/12, alle 12:00** (MIMIT, dal report competitor del 14/12; non riverificato). Troppo tardi per farne un contenuto: vale solo un messaggio diretto a chi aveva già la domanda pronta.
+7. **Da non fare:** dire che un tribunale ha bloccato Google; citare cosa dicono Montemagno, Gaito o Hormozi negli episodi della settimana, perché qui ci sono solo titoli e descrizioni; presentare i dati Istat come validi per chi ha meno di 10 addetti.
 
 ---
 
-*Fonti dei big: elenchi vidIQ (copie dell'08–09/12/2026), Rephonic (Montemagno; copia del 07/12 per Mazzucchelli), Apple Podcasts (copia del 13/12), Reletter (copia del 07/12), seths.blog (pagina 2), Spectator Australia e sahilbloom.com, aperti in questo run; dove manca, è indicato. Nessun dato di performance di Antonio disponibile. Nessun episodio, età, cifra o lettura di Antonio è stato inventato: dove serve c'è il segnaposto [TUA STORIA: …].*
+*Fonti dei big aperte in questo run: skande.com, justinwelsh.me e Substack di Welsh, Substack di Bloom, Bottoni, GaryVee e 20/80, seths.blog, Spectator Australia, stevenbartlett.com, minimba.com, elenchi Apple Podcasts (Hormozi, Martell, Gaito, Ascani), feed dei podcast di Montemagno, Vignali e Mazzucchelli, vidIQ (copie dell'08–09/12). Dove manca un dato, è indicato. Nessun dato di performance di Antonio disponibile. Nessun episodio, età, cifra o lettura di Antonio è stato inventato: dove serve c'è il segnaposto [TUA STORIA: …].*
