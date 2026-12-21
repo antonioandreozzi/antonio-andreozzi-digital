@@ -22,7 +22,7 @@
 ### Cosa ha funzionato nei competitor
 - **Performance dei competitor locali non verificabile:** nessuna fonte riporta views o condivisioni.
 - **Days to Connect (Caserta)** è il concorrente più rapido sulla ricerca "AI Campania": dati 2026 entro cinque giorni, ripartizioni complete (Nord-ovest 33,6%, Nord-est 31,5%, Centro 28,0%, Sud e Isole 23,3%), ostacoli, fondi, FAQ. Non risulta un piano operativo per una piccola impresa: dalla struttura della pagina, è lì che il nostro articolo può essere migliore.
-- **Agenzie italiane su Google Shopping:** almeno otto hanno già pubblicato una guida "cosa fare" ([S], più Boraso [A]). Sono pezzi tecnici per chi gestisce campagne; nei risultati visti nessuno parla a un negozio di Caserta o Napoli.
+- **Agenzie italiane su Google Shopping:** almeno sette hanno già pubblicato una guida "cosa fare" (Boraso [A], le altre [S]). Sono pezzi tecnici per chi gestisce campagne; nei risultati visti nessuno parla a un negozio di Caserta o Napoli.
 - **Big, numeri disponibili:** nessuna views nuova nella finestra. Gli elenchi vidIQ aperti sono gli stessi del report scorso, quindi non li ripeto come novità.
 
 ### Gap da sfruttare
@@ -226,9 +226,9 @@ Hook da adattare. Nessun numero di risultati di Antonio: non ne ho. Ogni dato es
    - **Campania 22,5%: letto solo su Days to Connect.** Nello Statreport la Campania compare nella Figura 4, ma il valore non è leggibile da qui: guardare la figura prima di scriverlo.
    - Va corretto anche il riassunto in `app/blog/page.tsx` ("circa un'impresa su dieci"). Quel numero viene da un'elaborazione I-Com su dati precedenti: va datato, non cancellato.
    - **Correzione al report del 14/12:** suggerivo di scrivere che Istat non pubblica il dato per la Campania. Con l'edizione 2026 la nota non vale più: **non aggiungerla**.
-2. **Le storie sono finite: serve almeno una risposta.** In `.claude/storie-personali.json` restano **meno di 3 storie non usate**. Due sono segnate `"used": false`, ma il seme 3 è già l'articolo del 30/11: **di fatto resta il solo seme 4 (tipo `umano`), e nessuna di tipo `lavoro`**. Oltre alla domanda A, tre domande dalla mappa diverse da quelle già fatte:
+2. **Le storie sono finite: serve almeno una risposta.** In `.claude/storie-personali.json` restano **meno di 3 storie non usate**. Due sono segnate `"used": false`, ma il seme 3 è già l'articolo del 30/11: **di fatto resta il solo seme 4 (tipo `umano`), e nessuna di tipo `lavoro`**. Oltre alla domanda A, tre domande dalla mappa, diverse da quelle del 14/12:
    - *Cosa hai smesso di fare?* (Scelte; serve anche per il contenuto B)
-   - *Il cliente che ti ha insegnato di più?* (Lavoro; anonimo o con il suo consenso, titolo 21)
+   - *Come è nata la Diagnosi? Da dove viene "Non vendiamo servizi. Costruiamo sistemi."?* (Lavoro; titoli 31 e 32)
    - *Quando hai deciso di fare questo lavoro? Cosa facevi prima?* (Origini; è la storia che i big raccontano per anni e ad Antonio manca ancora)
 3. **Ok (o no) alla bozza in `storia-in-attesa.md`**, ferma da 28 giorni. Proposta per chiuderla: **ok al Reel 2** con l'apertura di Capodanno, **scartare il Reel 1**, che racconta la stessa storia dell'articolo del 30/11. Finché resta aperta, la routine del martedì e del venerdì non scrive altro.
 4. **Reel 3 su Google Shopping** entro il 22/12: dopo Natale perde metà della forza. Le fonti sono lette.
