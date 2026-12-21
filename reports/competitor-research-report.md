@@ -157,7 +157,7 @@ Nessuna di queste fonti pubblica views o condivisioni: **performance non verific
 - `contributi AI PMI 2027 Campania`: solo dopo l'approvazione della manovra.
 - `voucher cloud cybersecurity Campania`: aperto fino al 20/01/2027 salvo esaurimento fondi. Secondo Innovation Post circa 90 dei 150 milioni sono stati chiesti nelle prime 24 ore: **verifica la disponibilità prima di parlarne**.
 
-**Da non inseguire:** `intelligenza artificiale Napoli` generico (Days to Connect), `bandi digitalizzazione Campania` (cosimo.dev e siti di finanza agevolata), `chatbot WhatsApp per aziende` nazionale, `GEO Napoli`, `Google Shopping sospeso Italia` (decine di guide in pochi giorni), `montaggio video Caserta` (non è il tuo servizio).
+**Da non inseguire:** `intelligenza artificiale Napoli` generico (Days to Connect), `bandi digitalizzazione Campania` (cosimo.dev e siti di finanza agevolata), `chatbot WhatsApp per aziende` nazionale, `GEO Napoli`, `Google Shopping sospeso Italia` (almeno dieci guide già viste), `montaggio video Caserta` (non è il tuo servizio).
 
 ---
 
