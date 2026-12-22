@@ -217,6 +217,7 @@
     "topic_id": null,
     "pillar": "Personali (richiesto da Antonio in chat: content strategy 21/12, famiglia 1 'Lezioni di vita', titolo 3 della mappa, formula 3 'bilancio dell'anno'; semi storie-personali id 5 e 6 confermati in chat il 22/12)",
     "emozione": "Riconoscimento",
-    "hook_pattern": "F. Citazione + contrasto"
+    "hook_pattern": "F. Citazione + contrasto",
+    "note": "Primo build Cloudflare (commit da74e65a) fallito; build locale OK (esclusi i Google Fonts, che da qui non si raggiungono). Rilanciato il 22/12 su richiesta di Antonio."
   }
 ]
