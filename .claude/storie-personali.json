@@ -67,6 +67,34 @@
       "cosa_non_dire": "Non inventare orari, sveglie, abitudini o gesti quotidiani: Antonio dice che una giornata tipo non ce l'ha.",
       "note_agente": "Dettato da Antonio in chat il 23/11/2026. Seme breve: si presta a un reel frase-tesi o a un post, meno a un articolo lungo.",
       "used": false
+    },
+    {
+      "id": 5,
+      "titolo": "Aprire il blog",
+      "racconto": "Ad agosto 2026 ho aperto il blog e ho iniziato a scrivere ogni settimana.",
+      "lezione": "Scrivere ogni settimana mi ha costretto a capire cosa penso davvero.",
+      "cosa_non_dire": "Non inventare episodi, numeri di lettori o reazioni.",
+      "tipo": "lavoro",
+      "titolo_mappa": "3",
+      "quando_dove": "2026",
+      "persone": "nessuna",
+      "numeri": "nessuno",
+      "note_agente": "Traccia proposta dall'agente e confermata da Antonio in chat il 22/12/2026 (scelta da elenco, senza aggiunte). Usata in lezioni-del-mio-2026, approvato da Antonio prima della pubblicazione.",
+      "used": true
+    },
+    {
+      "id": 6,
+      "titolo": "Raccontare i fallimenti",
+      "racconto": "A novembre 2026 ho pubblicato i primi articoli personali: il periodo dopo il primo progetto fallito, le frasi di casa, il sentirmi indietro.",
+      "lezione": "Mostrare le crepe avvicina più dei successi.",
+      "cosa_non_dire": "Non inventare reazioni dei lettori o messaggi ricevuti.",
+      "tipo": "lavoro",
+      "titolo_mappa": "3",
+      "quando_dove": "2026",
+      "persone": "nessuna",
+      "numeri": "nessuno",
+      "note_agente": "Traccia proposta dall'agente e confermata da Antonio in chat il 22/12/2026 (scelta da elenco, senza aggiunte). Usata in lezioni-del-mio-2026, approvato da Antonio prima della pubblicazione.",
+      "used": true
     }
   ]
 }

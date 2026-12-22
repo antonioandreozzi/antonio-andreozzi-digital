@@ -208,5 +208,15 @@
     "pillar": "E-commerce (apertura di attualità: stop annunci Google Shopping in Italia dal 16/12/2026, Engage e QuiFinanza; dati Istat Imprese e ICT 2026; art. 54-bis Codice del consumo)",
     "emozione": "Sicurezza",
     "hook_pattern": "D. Architettura e sistema"
+  },
+  {
+    "date": "2026-12-22",
+    "slug": "lezioni-del-mio-2026",
+    "source": "market",
+    "pool_file": null,
+    "topic_id": null,
+    "pillar": "Personali (richiesto da Antonio in chat: content strategy 21/12, famiglia 1 'Lezioni di vita', titolo 3 della mappa, formula 3 'bilancio dell'anno'; semi storie-personali id 5 e 6 confermati in chat il 22/12)",
+    "emozione": "Riconoscimento",
+    "hook_pattern": "F. Citazione + contrasto"
   }
 ]

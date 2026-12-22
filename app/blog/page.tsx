@@ -11,6 +11,13 @@ export const metadata: Metadata = {
 
 const posts: BlogPost[] = [
   {
+    date: '22 Dicembre 2026',
+    tag: 'Personali',
+    title: 'Le lezioni del mio 2026: due cose che nessuno mi aveva detto',
+    excerpt: 'A fine anno si fanno elenchi lunghi. Io ho tenuto solo le due lezioni che hanno cambiato davvero il modo in cui lavoro: scrivere per capire cosa penso, e smettere di nascondere le cadute.',
+    slug: 'lezioni-del-mio-2026',
+  },
+  {
     date: '21 Dicembre 2026',
     tag: 'E-commerce',
     title: 'Come aprire un e-commerce a Caserta e Napoli che vende davvero (e non si limita a esistere)',
