@@ -219,5 +219,25 @@
     "emozione": "Riconoscimento",
     "hook_pattern": "F. Citazione + contrasto",
     "note": "Primo build Cloudflare (commit da74e65a) fallito; build locale OK (esclusi i Google Fonts, che da qui non si raggiungono). Rilanciato il 22/12 su richiesta di Antonio."
+  },
+  {
+    "date": "2026-12-23",
+    "slug": "cambiato-idea-2026-scrivere-per-capire",
+    "source": "market",
+    "pool_file": null,
+    "topic_id": null,
+    "pillar": "Personali (richiesto da Antonio in chat: content strategy 21/12; seme storie-personali id 7 confermato in chat il 23/12; bozza approvata da Antonio prima della pubblicazione)",
+    "emozione": "Riconoscimento",
+    "hook_pattern": "F. Citazione + contrasto"
+  },
+  {
+    "date": "2026-12-23",
+    "slug": "errori-che-rifarei",
+    "source": "market",
+    "pool_file": null,
+    "topic_id": null,
+    "pillar": "Personali (richiesto da Antonio in chat: content strategy 21/12; seme storie-personali id 8 confermato in chat il 23/12; bozza approvata da Antonio prima della pubblicazione)",
+    "emozione": "Riconoscimento",
+    "hook_pattern": "H. Provocazione manifesto"
   }
 ]

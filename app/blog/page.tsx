@@ -11,6 +11,20 @@ export const metadata: Metadata = {
 
 const posts: BlogPost[] = [
   {
+    date: '23 Dicembre 2026',
+    tag: 'Personali',
+    title: 'La cosa su cui ho cambiato idea nel 2026: non si scrive dopo aver capito',
+    excerpt: 'A gennaio ero convinto che si dovesse scrivere solo dopo aver capito. A dicembre penso il contrario: il pensiero diventa chiaro mentre cerchi le parole, e vale anche per le decisioni di un’impresa.',
+    slug: 'cambiato-idea-2026-scrivere-per-capire',
+  },
+  {
+    date: '23 Dicembre 2026',
+    tag: 'Personali',
+    title: 'Se ricominciassi da capo, questi 3 errori li rifarei',
+    excerpt: 'Ci sono errori che si pagano come una multa e altri che si pagano come una retta. Tre dei miei, dal primo progetto fallito al confronto con gli altri, li rifarei tutti.',
+    slug: 'errori-che-rifarei',
+  },
+  {
     date: '22 Dicembre 2026',
     tag: 'Personali',
     title: 'Le lezioni del mio 2026: due cose che nessuno mi aveva detto',

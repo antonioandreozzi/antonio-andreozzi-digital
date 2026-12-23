@@ -95,6 +95,34 @@
       "numeri": "nessuno",
       "note_agente": "Traccia proposta dall'agente e confermata da Antonio in chat il 22/12/2026 (scelta da elenco, senza aggiunte). Usata in lezioni-del-mio-2026, approvato da Antonio prima della pubblicazione.",
       "used": true
+    },
+    {
+      "id": 7,
+      "tipo": "lavoro",
+      "titolo_mappa": "",
+      "titolo": "Scrivere dopo aver capito",
+      "racconto": "Fino all'inizio del 2026 pensavo di dover avere le idee chiare prima di scrivere. Con il blog (aperto ad agosto 2026, ritmo settimanale) ho scoperto che si capisce scrivendo.",
+      "quando_dove": "2026",
+      "persone": "nessuna",
+      "numeri": "nessuno",
+      "lezione": "Si comincia a scrivere quando si ha una domanda, non una risposta.",
+      "cosa_non_dire": "Settore, cifre e luogo dei primi progetti; nessun episodio non confermato.",
+      "note_agente": "Traccia proposta dall'agente e scelta da Antonio in chat il 23/12/2026. Usata in cambiato-idea-2026-scrivere-per-capire, pubblicato con l'ok di Antonio.",
+      "used": true
+    },
+    {
+      "id": 8,
+      "tipo": "lavoro",
+      "titolo_mappa": "",
+      "titolo": "Tre errori che rifarei",
+      "racconto": "Confermati da Antonio: lanciare i primi progetti (poi falliti), fermarmi dopo il fallimento, paragonarmi agli altri. Dettagli dai semi 1 e 3 e dagli articoli già pubblicati.",
+      "quando_dove": "2026",
+      "persone": "nessuna",
+      "numeri": "nessuno",
+      "lezione": "Alcuni errori si pagano come una multa, altri come una retta: questi tre mi hanno costretto a uscire dalla teoria.",
+      "cosa_non_dire": "Settore, cifre e luogo dei primi progetti; nessun episodio non confermato.",
+      "note_agente": "Traccia proposta dall'agente e scelta da Antonio in chat il 23/12/2026. Usata in errori-che-rifarei, pubblicato con l'ok di Antonio.",
+      "used": true
     }
   ]
 }
