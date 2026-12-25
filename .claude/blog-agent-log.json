@@ -239,5 +239,15 @@
     "pillar": "Personali (richiesto da Antonio in chat: content strategy 21/12; seme storie-personali id 8 confermato in chat il 23/12; bozza approvata da Antonio prima della pubblicazione)",
     "emozione": "Riconoscimento",
     "hook_pattern": "H. Provocazione manifesto"
+  },
+  {
+    "date": "2026-12-25",
+    "slug": "quanto-costa-app-pmi-caserta-napoli",
+    "source": "pool",
+    "pool_file": "topics",
+    "topic_id": 31,
+    "pillar": "App & Digital (topic 31; prezzi verificati su guide 2026 di pasqualepillitteri.it e techsy.io, quote store da Apple e Google)",
+    "emozione": "Calma",
+    "hook_pattern": "E. Dati e numeri concreti"
   }
 ]

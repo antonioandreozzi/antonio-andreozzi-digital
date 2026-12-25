@@ -11,6 +11,13 @@ export const metadata: Metadata = {
 
 const posts: BlogPost[] = [
   {
+    date: '25 Dicembre 2026',
+    tag: 'App & Digital',
+    title: 'Quanto costa davvero un’app per la tua impresa (e come non buttare i soldi)',
+    excerpt: 'Per la stessa «app semplice» le guide italiane indicano cifre che vanno da 800 a 48.000 euro. Cosa c’è dentro un preventivo, i costi che arrivano dopo il lancio e le quattro domande da farsi prima di spendere.',
+    slug: 'quanto-costa-app-pmi-caserta-napoli',
+  },
+  {
     date: '23 Dicembre 2026',
     tag: 'Personali',
     title: 'La cosa su cui ho cambiato idea nel 2026: non si scrive dopo aver capito',
