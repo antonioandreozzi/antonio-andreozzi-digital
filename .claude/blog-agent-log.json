@@ -289,5 +289,25 @@
     "pillar": "Brand (richiesto da Antonio in chat il 28/12; topic 32; idee da fonti verificate: Johnson e Goldstein, Science 2003, sull'effetto default; legge di Conway 1968; Neumeier, The Brand Gap; Dunford sul posizionamento)",
     "emozione": "Curiosità",
     "hook_pattern": "G. Scena cinematografica"
+  },
+  {
+    "date": "2026-12-28",
+    "slug": "clic-ai-overviews-search-console-pmi",
+    "source": "market",
+    "pool_file": null,
+    "topic_id": null,
+    "pillar": "AI (richiesto da Antonio in chat il 28/12; fonti: blog Google Search Central 1/12/2026, guida di Search Console, Pew Research 2025, SparkToro 2024, Eric Ries)",
+    "emozione": "Curiosità",
+    "hook_pattern": "E. Dati e numeri concreti"
+  },
+  {
+    "date": "2026-12-28",
+    "slug": "assistente-telefonico-ai-ristorante-napoli-caserta",
+    "source": "market",
+    "pool_file": null,
+    "topic_id": null,
+    "pillar": "AI (richiesto da Antonio in chat il 28/12; fonti: Google Duplex 2018 via NPR, AI Act art. 50, Danny Meyer, Will Guidara, Google AI Mode UK aprile 2026)",
+    "emozione": "Sicurezza",
+    "hook_pattern": "G. Scena cinematografica"
   }
 ]

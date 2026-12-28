@@ -12,6 +12,20 @@ export const metadata: Metadata = {
 const posts: BlogPost[] = [
   {
     date: '28 Dicembre 2026',
+    tag: 'AI',
+    title: 'Assistente AI al telefono del ristorante: quello che nessuno ti dice prima di attivarlo',
+    excerpt: 'Un assistente telefonico AI può salvare le prenotazioni del sabato sera, ma va progettato come un nuovo cameriere. Sei cose da sapere prima: dall’obbligo di dire che è un’AI ai casi limite come le allergie.',
+    slug: 'assistente-telefonico-ai-ristorante-napoli-caserta',
+  },
+  {
+    date: '28 Dicembre 2026',
+    tag: 'AI',
+    title: 'Nessuno guarda questo numero in Search Console. Da dicembre dice quanti clic ti porta l’AI di Google',
+    excerpt: 'Dal 1° dicembre Search Console mostra i clic che arrivano da AI Overviews e AI Mode. Dove trovarli, come leggerli e perché misurano il valore residuo delle tue pagine: quello che resta dopo il riassunto dell’AI.',
+    slug: 'clic-ai-overviews-search-console-pmi',
+  },
+  {
+    date: '28 Dicembre 2026',
     tag: 'Brand',
     title: 'Prima del sito, dell’app e dell’e-commerce: costruisci l’identità',
     excerpt: 'Ogni strumento digitale è una catena di piccole decisioni, e quelle che non prendi tu le prende il template. Cos’è davvero l’identità digitale di un’impresa e le cinque decisioni da scrivere prima di qualsiasi preventivo.',
