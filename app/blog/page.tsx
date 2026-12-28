@@ -11,6 +11,13 @@ export const metadata: Metadata = {
 
 const posts: BlogPost[] = [
   {
+    date: '28 Dicembre 2026',
+    tag: 'Brand',
+    title: 'Rebranding aziendale: prima di cambiare il logo, chiediti cosa è cambiato davvero',
+    excerpt: 'A gennaio viene voglia di rifare logo, colori e insegna, ma un marchio nuovo può cancellare anni di riconoscibilità. Quando il rebranding ha senso, quando è solo stanchezza del titolare e come farlo senza perdere i clienti che ti riconoscono.',
+    slug: 'rebranding-aziendale-pmi-caserta-napoli',
+  },
+  {
     date: '25 Dicembre 2026',
     tag: 'App & Digital',
     title: 'Quanto costa davvero un’app per la tua impresa (e come non buttare i soldi)',
