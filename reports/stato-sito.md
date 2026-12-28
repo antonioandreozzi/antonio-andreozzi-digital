@@ -1,6 +1,6 @@
 # Stato del sito — antonioandreozzidigital.com
 
-Generato il: 2026-12-21T12:22:57.566Z (lunedì 21 dicembre 2026 alle ore 13:22, ora di Roma)
+Generato il: 2026-12-28T13:43:21.069Z (lunedì 28 dicembre 2026 alle ore 14:43, ora di Roma)
 Fonte: GitHub Action `stato-sito.yml` (rete esterna, non l'ambiente cloud degli agenti)
 
 ## Esito
@@ -12,14 +12,14 @@ Fonte: GitHub Action `stato-sito.yml` (rete esterna, non l'ambiente cloud degli 
 
 | Pagina | Codice | Tempo | Esito |
 |---|---|---|---|
-| `/` | 200 | 241 ms | ✅ OK |
-| `/blog/` | 200 | 358 ms | ✅ OK |
-| `/risorse/` | 200 | 354 ms | ✅ OK |
-| `/diagnosi/` | 200 | 250 ms | ✅ OK |
-| `/lavora-con-me/` | 200 | 272 ms | ✅ OK |
-| `/sitemap.xml` | 200 | 221 ms | ✅ OK |
+| `/` | 200 | 256 ms | ✅ OK |
+| `/blog/` | 200 | 287 ms | ✅ OK |
+| `/risorse/` | 200 | 250 ms | ✅ OK |
+| `/diagnosi/` | 200 | 305 ms | ✅ OK |
+| `/lavora-con-me/` | 200 | 253 ms | ✅ OK |
+| `/sitemap.xml` | 200 | 41 ms | ✅ OK |
 
 ## Sitemap
 
-URL nella sitemap: **48** — controllate tutte, non OK: **0**.
+URL nella sitemap: **53** — controllate tutte, non OK: **0**.
 
