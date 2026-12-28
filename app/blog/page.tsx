@@ -12,6 +12,13 @@ export const metadata: Metadata = {
 const posts: BlogPost[] = [
   {
     date: '28 Dicembre 2026',
+    tag: 'App & Digital',
+    title: '3 errori da evitare se a gennaio rifai il sito della tua attività',
+    excerpt: 'Il sito è l’unico dipendente che parla con tutti i tuoi clienti e che quasi nessuno ha mai formato. Tre errori da evitare quando lo rifai: partire dalla grafica, demolire invece di ristrutturare, progettarlo dalla scrivania invece che dal telefono del cliente.',
+    slug: 'rifare-sito-web-errori-pmi-caserta-napoli',
+  },
+  {
+    date: '28 Dicembre 2026',
     tag: 'Personali',
     title: '6 lezioni da 2 anni di lavoro da solo',
     excerpt: 'Un’azienda ti regala strutture che non noti finché non le perdi: un capo, dei testimoni, dei colleghi, un criterio. Lavorare da solo vuol dire ricostruirle una per una, dentro una persona sola.',

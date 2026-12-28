@@ -269,5 +269,15 @@
     "pillar": "Personali (richiesto da Antonio in chat il 28/12: titolo '[N] lezioni da [N] anni di lavoro da solo', 2 anni confermati da lui; lezioni scelte da lui su semi 1, 3, 4, 5, 6, 8; citazioni di Seneca verificate; bozza approvata da Antonio prima della pubblicazione)",
     "emozione": "Riconoscimento",
     "hook_pattern": "D. Architettura e sistema"
+  },
+  {
+    "date": "2026-12-28",
+    "slug": "rifare-sito-web-errori-pmi-caserta-napoli",
+    "source": "market",
+    "pool_file": null,
+    "topic_id": null,
+    "pillar": "App & Digital (richiesto da Antonio in chat il 28/12, titolo n. 9 della sua lista; idee da fonti USA verificate: Zeldman 2008, Nielsen 2011, NN/g 2015, StoryBrand grunt test, Sheridan Big 5, guida Google ai cambi di sito, mobile-first dal 5/7/2024)",
+    "emozione": "Sicurezza",
+    "hook_pattern": "A. Verità scomoda italiana"
   }
 ]
