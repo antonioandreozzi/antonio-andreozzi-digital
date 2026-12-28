@@ -309,5 +309,15 @@
     "pillar": "AI (richiesto da Antonio in chat il 28/12; fonti: Google Duplex 2018 via NPR, AI Act art. 50, Danny Meyer, Will Guidara, Google AI Mode UK aprile 2026)",
     "emozione": "Sicurezza",
     "hook_pattern": "G. Scena cinematografica"
+  },
+  {
+    "date": "2026-12-28",
+    "slug": "cresciuti-duri-educazione-lavoro",
+    "source": "market",
+    "pool_file": null,
+    "topic_id": null,
+    "pillar": "Personali (richiesto da Antonio in chat il 28/12; storia confermata da lui, seme 10; fonti: Russell 1932, Mullainathan e Shafir 2013, Derek Thompson 2019, Brené Brown TED2012; bozza approvata da Antonio prima della pubblicazione)",
+    "emozione": "Riconoscimento",
+    "hook_pattern": "H. Provocazione manifesto"
   }
 ]

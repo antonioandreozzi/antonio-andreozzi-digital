@@ -38,7 +38,8 @@
       "numeri": "nessuno",
       "lezione": "Alcune frasi di casa mi sono servite (il sacrificio); altre vanno riconosciute perché decidono al posto tuo nei momenti di rischio.",
       "cosa_non_dire": "Dettagli su mia madre oltre una menzione.",
-      "used": true
+      "used": true,
+      "note_agente": "Il 28/12/2026 Antonio ha cambiato idea: anche la frase sui soldi non è un buon insegnamento. Correzione pubblica in cresciuti-duri-educazione-lavoro."
     },
     {
       "id": 3,
@@ -136,6 +137,20 @@
       "lezione": "Lavorare da solo vuol dire ricostruire in piccolo le strutture che un'azienda ti dà gratis.",
       "cosa_non_dire": "Non inventare l'anno di inizio, cosa faceva prima o episodi non confermati.",
       "note_agente": "Usata in lezioni-lavorare-da-solo, pubblicato con l'ok di Antonio.",
+      "used": true
+    },
+    {
+      "id": 10,
+      "tipo": "umano",
+      "titolo_mappa": "",
+      "titolo": "Cresciuti duri: niente da tenere",
+      "racconto": "In casa 'essere cresciuti duri' voleva dire due frasi: 'Prima il dovere, poi il piacere' e 'I soldi non crescono sugli alberi'. Di quell'educazione, nel lavoro, Antonio non tiene niente: non li considera buoni insegnamenti. Ha lasciato andare la paura del rischio, il valore misurato sul lavoro, il fare tutto da solo, il nascondere le cadute.",
+      "quando_dove": "infanzia, in casa",
+      "persone": "Nessuno nominato: solo 'in casa'.",
+      "numeri": "nessuno",
+      "lezione": "Comprensione per chi diceva quelle frasi, non gratitudine per le frasi.",
+      "cosa_non_dire": "Non nominare familiari; non inventare episodi dell'infanzia; non dire che quell'educazione gli ha dato qualcosa di buono.",
+      "note_agente": "Confermato da Antonio in chat il 28/12/2026 (scelte da elenco + 'nulla' scritto da lui). Usata in cresciuti-duri-educazione-lavoro, pubblicato con il suo ok.",
       "used": true
     }
   ]

@@ -12,6 +12,13 @@ export const metadata: Metadata = {
 const posts: BlogPost[] = [
   {
     date: '28 Dicembre 2026',
+    tag: 'Personali',
+    title: 'Ci hanno cresciuti duri. Di quell’educazione, nel lavoro, non tengo niente',
+    excerpt: '«Prima il dovere, poi il piacere» e «i soldi non crescono sugli alberi»: perché per chi fa impresa non sono buoni insegnamenti. Le quattro cose che ho lasciato andare, e cosa ho messo al loro posto.',
+    slug: 'cresciuti-duri-educazione-lavoro',
+  },
+  {
+    date: '28 Dicembre 2026',
     tag: 'AI',
     title: 'Assistente AI al telefono del ristorante: quello che nessuno ti dice prima di attivarlo',
     excerpt: 'Un assistente telefonico AI può salvare le prenotazioni del sabato sera, ma va progettato come un nuovo cameriere. Sei cose da sapere prima: dall’obbligo di dire che è un’AI ai casi limite come le allergie.',
