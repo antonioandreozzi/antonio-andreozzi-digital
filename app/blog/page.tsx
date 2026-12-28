@@ -12,6 +12,13 @@ export const metadata: Metadata = {
 const posts: BlogPost[] = [
   {
     date: '28 Dicembre 2026',
+    tag: 'Personali',
+    title: '6 lezioni da 2 anni di lavoro da solo',
+    excerpt: 'Un’azienda ti regala strutture che non noti finché non le perdi: un capo, dei testimoni, dei colleghi, un criterio. Lavorare da solo vuol dire ricostruirle una per una, dentro una persona sola.',
+    slug: 'lezioni-lavorare-da-solo',
+  },
+  {
+    date: '28 Dicembre 2026',
     tag: 'Brand',
     title: 'Rebranding aziendale: prima di cambiare il logo, chiediti cosa è cambiato davvero',
     excerpt: 'A gennaio viene voglia di rifare logo, colori e insegna, ma un marchio nuovo può cancellare anni di riconoscibilità. Quando il rebranding ha senso, quando è solo stanchezza del titolare e come farlo senza perdere i clienti che ti riconoscono.',

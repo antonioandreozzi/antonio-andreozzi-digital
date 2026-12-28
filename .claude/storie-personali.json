@@ -51,8 +51,8 @@
       "numeri": "nessuno",
       "lezione": "Il confronto con gli altri ti fa sentire indietro; un mattoncino al giorno, anno dopo anno, ti rimette in cammino.",
       "cosa_non_dire": "Non inventare anni, età, luoghi né episodi. Non attribuire ad Antonio la lettura di autori o libri precisi finché non li indica lui: le idee di filosofi e psicologi si possono citare come riflessione generale, non come 'ho letto X'.",
-      "note_agente": "Dettato da Antonio in chat il 23/11/2026. Ha chiesto di arricchire la parte su filosofi e psicologi: va fatto come riflessione, senza inventare le sue letture.",
-      "used": false
+      "note_agente": "Dettato da Antonio in chat il 23/11/2026. Ha chiesto di arricchire la parte su filosofi e psicologi: va fatto come riflessione, senza inventare le sue letture. Usata in lezioni-lavorare-da-solo (28/12/2026), pubblicato con l'ok di Antonio in chat.",
+      "used": true
     },
     {
       "id": 4,
@@ -65,8 +65,8 @@
       "numeri": "nessuno",
       "lezione": "Non serve una routine perfetta: serve fare un passo in più rispetto a ieri.",
       "cosa_non_dire": "Non inventare orari, sveglie, abitudini o gesti quotidiani: Antonio dice che una giornata tipo non ce l'ha.",
-      "note_agente": "Dettato da Antonio in chat il 23/11/2026. Seme breve: si presta a un reel frase-tesi o a un post, meno a un articolo lungo.",
-      "used": false
+      "note_agente": "Dettato da Antonio in chat il 23/11/2026. Seme breve: si presta a un reel frase-tesi o a un post, meno a un articolo lungo. Usata in lezioni-lavorare-da-solo (28/12/2026), pubblicato con l'ok di Antonio in chat.",
+      "used": true
     },
     {
       "id": 5,
@@ -122,6 +122,20 @@
       "lezione": "Alcuni errori si pagano come una multa, altri come una retta: questi tre mi hanno costretto a uscire dalla teoria.",
       "cosa_non_dire": "Settore, cifre e luogo dei primi progetti; nessun episodio non confermato.",
       "note_agente": "Traccia proposta dall'agente e scelta da Antonio in chat il 23/12/2026. Usata in errori-che-rifarei, pubblicato con l'ok di Antonio.",
+      "used": true
+    },
+    {
+      "id": 9,
+      "tipo": "lavoro",
+      "titolo_mappa": "",
+      "titolo": "Due anni di lavoro da solo",
+      "racconto": "Antonio lavora da solo da 2 anni (confermato in chat il 28/12/2026).",
+      "quando_dove": "fino a dicembre 2026",
+      "persone": "nessuna",
+      "numeri": "2 anni",
+      "lezione": "Lavorare da solo vuol dire ricostruire in piccolo le strutture che un'azienda ti dà gratis.",
+      "cosa_non_dire": "Non inventare l'anno di inizio, cosa faceva prima o episodi non confermati.",
+      "note_agente": "Usata in lezioni-lavorare-da-solo, pubblicato con l'ok di Antonio.",
       "used": true
     }
   ]
