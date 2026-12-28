@@ -12,6 +12,13 @@ export const metadata: Metadata = {
 const posts: BlogPost[] = [
   {
     date: '28 Dicembre 2026',
+    tag: 'Brand',
+    title: 'Prima del sito, dell’app e dell’e-commerce: costruisci l’identità',
+    excerpt: 'Ogni strumento digitale è una catena di piccole decisioni, e quelle che non prendi tu le prende il template. Cos’è davvero l’identità digitale di un’impresa e le cinque decisioni da scrivere prima di qualsiasi preventivo.',
+    slug: 'identita-digitale-impresa-caserta-napoli',
+  },
+  {
+    date: '28 Dicembre 2026',
     tag: 'App & Digital',
     title: '3 errori da evitare se a gennaio rifai il sito della tua attività',
     excerpt: 'Il sito è l’unico dipendente che parla con tutti i tuoi clienti e che quasi nessuno ha mai formato. Tre errori da evitare quando lo rifai: partire dalla grafica, demolire invece di ristrutturare, progettarlo dalla scrivania invece che dal telefono del cliente.',

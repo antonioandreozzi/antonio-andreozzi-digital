@@ -279,5 +279,15 @@
     "pillar": "App & Digital (richiesto da Antonio in chat il 28/12, titolo n. 9 della sua lista; idee da fonti USA verificate: Zeldman 2008, Nielsen 2011, NN/g 2015, StoryBrand grunt test, Sheridan Big 5, guida Google ai cambi di sito, mobile-first dal 5/7/2024)",
     "emozione": "Sicurezza",
     "hook_pattern": "A. Verità scomoda italiana"
+  },
+  {
+    "date": "2026-12-28",
+    "slug": "identita-digitale-impresa-caserta-napoli",
+    "source": "pool",
+    "pool_file": "topics",
+    "topic_id": 32,
+    "pillar": "Brand (richiesto da Antonio in chat il 28/12; topic 32; idee da fonti verificate: Johnson e Goldstein, Science 2003, sull'effetto default; legge di Conway 1968; Neumeier, The Brand Gap; Dunford sul posizionamento)",
+    "emozione": "Curiosità",
+    "hook_pattern": "G. Scena cinematografica"
   }
 ]
