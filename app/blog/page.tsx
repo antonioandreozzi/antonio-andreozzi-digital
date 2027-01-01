@@ -11,6 +11,13 @@ export const metadata: Metadata = {
 
 const posts: BlogPost[] = [
   {
+    date: '1 Gennaio 2027',
+    tag: 'Voce',
+    title: 'Nei vocali sei brillante, nei post sembri un altro: come trovare la propria voce da imprenditore',
+    excerpt: 'Al telefono e nei vocali sei chiaro e diretto, poi scrivi un post e parli come un verbale. Perché succede e quattro passaggi per trovare la propria voce senza inventarti un personaggio.',
+    slug: 'trovare-la-propria-voce-imprenditore-napoli-caserta',
+  },
+  {
     date: '28 Dicembre 2026',
     tag: 'Personali',
     title: 'Ci hanno cresciuti duri. Di quell’educazione, nel lavoro, non tengo niente',

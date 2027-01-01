@@ -319,5 +319,15 @@
     "pillar": "Personali (richiesto da Antonio in chat il 28/12; storia confermata da lui, seme 10; fonti: Russell 1932, Mullainathan e Shafir 2013, Derek Thompson 2019, Brené Brown TED2012; bozza approvata da Antonio prima della pubblicazione)",
     "emozione": "Riconoscimento",
     "hook_pattern": "H. Provocazione manifesto"
+  },
+  {
+    "date": "2027-01-01",
+    "slug": "trovare-la-propria-voce-imprenditore-napoli-caserta",
+    "source": "pool",
+    "pool_file": "topics",
+    "topic_id": 13,
+    "pillar": "Voce (topic 13; apertura stagionale: buoni propositi di inizio anno; fonti: Calvino, L'antilingua, Il Giorno 3/2/1965; Zinsser, On Writing Well; saldi del 5/1 scartati come tema perché sconti/brand già coperto dall'articolo Black Friday)",
+    "emozione": "Calma",
+    "hook_pattern": "I. Curiosità domestica"
   }
 ]
